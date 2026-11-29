@@ -1,8 +1,5 @@
 {
   "seenItems": {
-    "official:USTC News:https://news.ustc.edu.cn/info/1049/96776.htm": 1794750345194,
-    "departments:地球和空间科学学院:https://ess.ustc.edu.cn/2026/1031/c40033a758130/page.htm": 1794750412587,
-    "departments:核科学技术学院:https://www.snst.ustc.edu.cn/2026/1027/c42058a758224/page.htm": 1794750449403,
     "official:USTC News:https://news.ustc.edu.cn/info/1048/96932.htm": 1794842662861,
     "official:USTC News:https://news.ustc.edu.cn/info/1048/96931.htm": 1794842662861,
     "official:USTC News:https://news.ustc.edu.cn/info/1056/96924.htm": 1794842662861,
@@ -250,6 +247,14 @@
     "papers:QbitAI:https://www.qbitai.com/?p=513507": 1795879258269,
     "papers:QbitAI:https://www.qbitai.com/?p=513484": 1795879258269,
     "papers:QbitAI:https://www.qbitai.com/?p=513463": 1795879258269,
-    "papers:QbitAI:https://www.qbitai.com/?p=513428": 1795879258269
+    "papers:QbitAI:https://www.qbitai.com/?p=513428": 1795879258269,
+    "official:USTC News:https://news.ustc.edu.cn/info/1049/96902.htm": 1795965675562,
+    "departments:工程科学学院:https://ses.ustc.edu.cn/2026/1129/c1654a761044/page.htm": 1795965692502,
+    "papers:QbitAI:https://www.qbitai.com/?p=513767": 1795965739640,
+    "papers:QbitAI:https://www.qbitai.com/?p=513753": 1795965739640,
+    "papers:QbitAI:https://www.qbitai.com/?p=513721": 1795965739640,
+    "papers:QbitAI:https://www.qbitai.com/?p=513695": 1795965739640,
+    "papers:QbitAI:https://www.qbitai.com/?p=513654": 1795965739640,
+    "papers:QbitAI:https://www.qbitai.com/?p=513642": 1795965739640
   }
 }
