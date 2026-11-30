@@ -1,13 +1,13 @@
 {
   "status": "ok",
   "mode": "generate",
-  "generatedAt": "2026-11-29T15:21:12.993Z",
+  "generatedAt": "2026-11-30T18:51:35.786Z",
   "categories": {
     "official": {
-      "itemCount": 1,
-      "okSources": 1,
-      "emptySources": 1,
-      "errorSources": 0,
+      "itemCount": 0,
+      "okSources": 0,
+      "emptySources": 0,
+      "errorSources": 2,
       "sourceCount": 2,
       "sources": [
         {
@@ -15,34 +15,34 @@
           "category": "official",
           "type": "scrape",
           "indexUrl": "https://news.ustc.edu.cn/",
-          "status": "ok",
-          "candidateCount": 18,
-          "selectedCount": 1,
-          "skippedSeen": 15,
-          "sampleTitles": [
-            "吴朝晖调研中国科学技术大学"
-          ],
-          "warnings": []
+          "status": "error",
+          "candidateCount": 0,
+          "selectedCount": 0,
+          "skippedSeen": 0,
+          "sampleTitles": [],
+          "warnings": [],
+          "error": "fetch failed"
         },
         {
           "name": "USTC Academic Affairs",
           "category": "official",
           "type": "scrape",
           "indexUrl": "https://www.teach.ustc.edu.cn/category/notice/notice-teaching",
-          "status": "empty",
-          "candidateCount": 14,
+          "status": "error",
+          "candidateCount": 0,
           "selectedCount": 0,
-          "skippedSeen": 4,
+          "skippedSeen": 0,
           "sampleTitles": [],
-          "warnings": []
+          "warnings": [],
+          "error": "fetch failed"
         }
       ]
     },
     "departments": {
-      "itemCount": 1,
-      "okSources": 1,
-      "emptySources": 5,
-      "errorSources": 21,
+      "itemCount": 2,
+      "okSources": 2,
+      "emptySources": 9,
+      "errorSources": 16,
       "sourceCount": 27,
       "sources": [
         {
@@ -63,59 +63,46 @@
           "category": "departments",
           "type": "scrape",
           "indexUrl": "https://math.ustc.edu.cn/",
-          "status": "error",
-          "candidateCount": 0,
+          "status": "empty",
+          "candidateCount": 24,
           "selectedCount": 0,
-          "skippedSeen": 0,
+          "skippedSeen": 11,
           "sampleTitles": [],
-          "warnings": [],
-          "error": "fetch failed"
+          "warnings": [
+            "http://igp.ustc.edu.cn/2026/1130/c28838a761082/page.htm: fetch failed"
+          ]
         },
         {
           "name": "物理学院",
           "category": "departments",
           "type": "scrape",
           "indexUrl": "https://physics.ustc.edu.cn/",
-          "status": "error",
-          "candidateCount": 0,
+          "status": "empty",
+          "candidateCount": 17,
           "selectedCount": 0,
-          "skippedSeen": 0,
+          "skippedSeen": 5,
           "sampleTitles": [],
-          "warnings": [],
-          "error": "fetch failed"
+          "warnings": [
+            "http://physics.ustc.edu.cn/2025/0919/c3586a701750/page.htm: fetch failed"
+          ]
         },
         {
           "name": "化学与材料科学学院",
           "category": "departments",
           "type": "scrape",
           "indexUrl": "https://scms.ustc.edu.cn/",
-          "status": "error",
-          "candidateCount": 0,
+          "status": "empty",
+          "candidateCount": 18,
           "selectedCount": 0,
           "skippedSeen": 0,
           "sampleTitles": [],
-          "warnings": [],
-          "error": "fetch failed"
+          "warnings": []
         },
         {
           "name": "工程科学学院",
           "category": "departments",
           "type": "scrape",
           "indexUrl": "https://ses.ustc.edu.cn/",
-          "status": "ok",
-          "candidateCount": 10,
-          "selectedCount": 1,
-          "skippedSeen": 6,
-          "sampleTitles": [
-            "从力触觉传感前沿到学业规划——2026级钱学森力学科技英才班第二期“力学微沙龙”活动顺利举行"
-          ],
-          "warnings": []
-        },
-        {
-          "name": "信息与智能学部",
-          "category": "departments",
-          "type": "scrape",
-          "indexUrl": "https://iid.ustc.edu.cn/",
           "status": "error",
           "candidateCount": 0,
           "selectedCount": 0,
@@ -123,6 +110,18 @@
           "sampleTitles": [],
           "warnings": [],
           "error": "fetch failed"
+        },
+        {
+          "name": "信息与智能学部",
+          "category": "departments",
+          "type": "scrape",
+          "indexUrl": "https://iid.ustc.edu.cn/",
+          "status": "empty",
+          "candidateCount": 0,
+          "selectedCount": 0,
+          "skippedSeen": 0,
+          "sampleTitles": [],
+          "warnings": []
         },
         {
           "name": "信息科学技术学院",
@@ -155,18 +154,6 @@
           "category": "departments",
           "type": "scrape",
           "indexUrl": "https://saids.ustc.edu.cn/",
-          "status": "empty",
-          "candidateCount": 24,
-          "selectedCount": 0,
-          "skippedSeen": 2,
-          "sampleTitles": [],
-          "warnings": []
-        },
-        {
-          "name": "网络空间安全学院",
-          "category": "departments",
-          "type": "scrape",
-          "indexUrl": "https://cybersec.ustc.edu.cn/",
           "status": "error",
           "candidateCount": 0,
           "selectedCount": 0,
@@ -176,16 +163,29 @@
           "error": "fetch failed"
         },
         {
+          "name": "网络空间安全学院",
+          "category": "departments",
+          "type": "scrape",
+          "indexUrl": "https://cybersec.ustc.edu.cn/",
+          "status": "empty",
+          "candidateCount": 24,
+          "selectedCount": 0,
+          "skippedSeen": 1,
+          "sampleTitles": [],
+          "warnings": []
+        },
+        {
           "name": "微电子学院",
           "category": "departments",
           "type": "scrape",
           "indexUrl": "https://sme.ustc.edu.cn/",
-          "status": "empty",
-          "candidateCount": 11,
+          "status": "error",
+          "candidateCount": 0,
           "selectedCount": 0,
-          "skippedSeen": 4,
+          "skippedSeen": 0,
           "sampleTitles": [],
-          "warnings": []
+          "warnings": [],
+          "error": "fetch failed"
         },
         {
           "name": "软件学院",
@@ -205,31 +205,22 @@
           "category": "departments",
           "type": "scrape",
           "indexUrl": "https://ess.ustc.edu.cn/",
-          "status": "error",
-          "candidateCount": 0,
-          "selectedCount": 0,
-          "skippedSeen": 0,
-          "sampleTitles": [],
-          "warnings": [],
-          "error": "fetch failed"
+          "status": "ok",
+          "candidateCount": 14,
+          "selectedCount": 1,
+          "skippedSeen": 4,
+          "sampleTitles": [
+            "第475期双清论坛（青年）“精准智能化学与活力地球系统：新范式与新理论”召开"
+          ],
+          "warnings": [
+            "http://ess.ustc.edu.cn/2026/1019/c41222a756305/page.htm: fetch failed"
+          ]
         },
         {
           "name": "生命科学与医学部",
           "category": "departments",
           "type": "scrape",
           "indexUrl": "https://biomed.ustc.edu.cn/",
-          "status": "empty",
-          "candidateCount": 24,
-          "selectedCount": 0,
-          "skippedSeen": 4,
-          "sampleTitles": [],
-          "warnings": []
-        },
-        {
-          "name": "生命科学学院",
-          "category": "departments",
-          "type": "scrape",
-          "indexUrl": "https://biox.ustc.edu.cn/",
           "status": "error",
           "candidateCount": 0,
           "selectedCount": 0,
@@ -237,6 +228,20 @@
           "sampleTitles": [],
           "warnings": [],
           "error": "fetch failed"
+        },
+        {
+          "name": "生命科学学院",
+          "category": "departments",
+          "type": "scrape",
+          "indexUrl": "https://biox.ustc.edu.cn/",
+          "status": "ok",
+          "candidateCount": 16,
+          "selectedCount": 1,
+          "skippedSeen": 3,
+          "sampleTitles": [
+            "基金委通知：“脑机接口大模型解码算法研发及其在线应用”专项项目"
+          ],
+          "warnings": []
         },
         {
           "name": "基础医学院",
@@ -320,13 +325,12 @@
           "category": "departments",
           "type": "scrape",
           "indexUrl": "https://marx.ustc.edu.cn/",
-          "status": "error",
-          "candidateCount": 0,
+          "status": "empty",
+          "candidateCount": 22,
           "selectedCount": 0,
           "skippedSeen": 0,
           "sampleTitles": [],
-          "warnings": [],
-          "error": "fetch failed"
+          "warnings": []
         },
         {
           "name": "环境科学与工程系（直属）",
@@ -384,13 +388,12 @@
           "category": "departments",
           "type": "scrape",
           "indexUrl": "https://fbs.ustc.edu.cn/",
-          "status": "error",
-          "candidateCount": 0,
+          "status": "empty",
+          "candidateCount": 16,
           "selectedCount": 0,
           "skippedSeen": 0,
           "sampleTitles": [],
-          "warnings": [],
-          "error": "fetch failed"
+          "warnings": []
         }
       ]
     },
@@ -412,15 +415,16 @@
           "skippedSeen": 8,
           "sampleTitles": [],
           "warnings": [
-            "https://www.job.ustc.edu.cn/Recruitments/info.aspx?itemid=11333: fetch failed"
+            "https://www.job.ustc.edu.cn/Recruitments/info.aspx?itemid=11333: fetch failed",
+            "https://www.job.ustc.edu.cn/Recruitments/info.aspx?itemid=11330: fetch failed"
           ]
         }
       ]
     },
     "tech": {
-      "itemCount": 0,
-      "okSources": 0,
-      "emptySources": 1,
+      "itemCount": 5,
+      "okSources": 1,
+      "emptySources": 0,
       "errorSources": 0,
       "sourceCount": 1,
       "sources": [
@@ -429,11 +433,15 @@
           "category": "tech",
           "type": "rss",
           "indexUrl": "https://www.technologyreview.com/feed/",
-          "status": "empty",
+          "status": "ok",
           "candidateCount": 10,
-          "selectedCount": 0,
-          "skippedSeen": 10,
-          "sampleTitles": [],
+          "selectedCount": 5,
+          "skippedSeen": 5,
+          "sampleTitles": [
+            "AI has helped crack the No. 1 problem in math. What now?",
+            "Here’s what you need to know about AI’s potential threat to encryption",
+            "The Download: AI’s prediction revolution and Starlink’s Iran controversy"
+          ],
           "warnings": []
         }
       ]
@@ -455,9 +463,9 @@
           "selectedCount": 6,
           "skippedSeen": 0,
           "sampleTitles": [
-            "o1之父劝优秀学生抓紧辍学，“等毕业再来搞AI就晚了！”",
-            "无需Agent！Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产力",
-            "腾讯AI赛马：WorkBuddy已立"
+            "请以我的名字呼唤我，从这一年的变化追问商业的下一程丨WISE2026圆满落幕",
+            "70+机器人公司投出具身第一云：优化Ego视频位姿恢复，砍掉43%GPU用时",
+            "百川智能携手国家超算济南中心助力山东医疗健康数智化升级"
           ],
           "warnings": []
         }
@@ -465,10 +473,10 @@
     }
   },
   "summary": {
-    "official": 1,
-    "departments": 1,
+    "official": 0,
+    "departments": 2,
     "jobs": 0,
-    "tech": 0,
+    "tech": 5,
     "papers": 6
   }
 }

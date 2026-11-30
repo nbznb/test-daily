@@ -1,19 +1,14 @@
 {
-  "generatedAt": "2026-11-29T15:22:19.640Z",
-  "official": [
-    {
-      "source": "official",
-      "sourceName": "USTC News",
-      "title": "吴朝晖调研中国科学技术大学",
-      "url": "https://news.ustc.edu.cn/info/1049/96902.htm",
-      "publishedAt": null,
-      "summary": "11月5日至6日，中国科学院副院长、党组副书记吴朝晖赴中国科学技术大学开展调研，并为本科生讲授思政课。中国科大党委书记舒歌群陪同调研。 调研组走进校史馆、图书馆、党员主题教育基地以及廉洁文化教育基地，详细了解校史校情，考察创新实践、艺术教育等育人阵地；前往微观磁共振重点实验室、国家同步辐射实验室等，听取重大基础科学问题突破、先进实验平台建设以及智慧校园建设进展介绍，并同一线科研人员和师生深入交流。 中国科学院人才与人事局、机关党委有关负责同志参加调研。 （中国科学院网站）"
-    }
-  ],
+  "generatedAt": "2026-11-30T18:53:00.675Z",
+  "official": [],
   "stats": {
-    "officialItems": 1
+    "officialItems": 0
   },
   "meta": {
     "sourceCount": 2
-  }
+  },
+  "errors": [
+    "official: USTC News: fetch failed",
+    "official: USTC Academic Affairs: fetch failed"
+  ]
 }
