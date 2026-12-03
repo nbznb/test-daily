@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "mode": "generate",
-  "generatedAt": "2026-12-02T01:50:41.066Z",
+  "generatedAt": "2026-12-03T06:46:44.591Z",
   "categories": {
     "official": {
       "itemCount": 8,
@@ -18,11 +18,11 @@
           "status": "ok",
           "candidateCount": 21,
           "selectedCount": 8,
-          "skippedSeen": 7,
+          "skippedSeen": 11,
           "sampleTitles": [
-            "从戈壁现场到工程科学：工程科学学院师生的神舟二十四之行",
-            "中国科大在两条核跃迁谱线上实现固态钍核光钟闭环运行",
-            "【合肥日报】AI时代需要培养学生什么能力？"
+            "第四届中国科学技术大学数学科学学院研究生学术论坛成功举办",
+            "中国科大天文考古团队将中国节气与历法起源的确切证据上溯至五千多年之前",
+            "【科学网】中国科大取得核光钟研制的重要突破"
           ],
           "warnings": []
         },
@@ -41,7 +41,7 @@
       ]
     },
     "departments": {
-      "itemCount": 19,
+      "itemCount": 15,
       "okSources": 10,
       "emptySources": 15,
       "errorSources": 2,
@@ -54,12 +54,10 @@
           "indexUrl": "https://sgy.ustc.edu.cn/",
           "status": "ok",
           "candidateCount": 9,
-          "selectedCount": 3,
-          "skippedSeen": 3,
+          "selectedCount": 1,
+          "skippedSeen": 6,
           "sampleTitles": [
-            "少年班论坛聚焦科学智能——江俊教授从机器化学家视角谈挑战与机遇",
-            "关于2026-2027学年郭沫若奖学金初评结果的公示",
-            "关于2026-2027学年郭沫若奖学金候选人资格审查情况的公示"
+            "何友院士作客少年班论坛：人工智能发展前沿"
           ],
           "warnings": []
         },
@@ -71,11 +69,11 @@
           "status": "ok",
           "candidateCount": 24,
           "selectedCount": 3,
-          "skippedSeen": 8,
+          "skippedSeen": 6,
           "sampleTitles": [
-            "12-03【姜勇刚】Review Lab: Aligning Proof Verification with Mathematical Peer Review",
-            "12-07【符方伟】新楼310 图论组合系列报告",
-            "第四届中国科学技术大学数学科学学院研究生学术论坛成功举办"
+            "12-04【佟志成】五教5307 动力系统系列报告",
+            "12-10【来米加】腾讯会议 几何分析系列报告",
+            "12-03【卢键方】管理楼1208 科学技术系列报告"
           ],
           "warnings": []
         },
@@ -84,11 +82,15 @@
           "category": "departments",
           "type": "scrape",
           "indexUrl": "https://physics.ustc.edu.cn/",
-          "status": "empty",
+          "status": "ok",
           "candidateCount": 17,
-          "selectedCount": 0,
-          "skippedSeen": 5,
-          "sampleTitles": [],
+          "selectedCount": 3,
+          "skippedSeen": 2,
+          "sampleTitles": [
+            "光学与光学工程系概况",
+            "微电子学与固体电子学",
+            "软凝聚态生物物理"
+          ],
           "warnings": []
         },
         {
@@ -110,12 +112,10 @@
           "indexUrl": "https://ses.ustc.edu.cn/",
           "status": "ok",
           "candidateCount": 11,
-          "selectedCount": 3,
-          "skippedSeen": 6,
+          "selectedCount": 1,
+          "skippedSeen": 8,
           "sampleTitles": [
-            "实验流体研究生党支部开展\"痕迹意识与科研诚信\"主题党日活动",
-            "2026级本科5班开展心理健康教育活动",
-            "2026级本科六班召开安全教育主题班会"
+            "2025级本科5班召开十一月班会"
           ],
           "warnings": []
         },
@@ -160,13 +160,11 @@
           "category": "departments",
           "type": "scrape",
           "indexUrl": "https://saids.ustc.edu.cn/",
-          "status": "ok",
+          "status": "empty",
           "candidateCount": 24,
-          "selectedCount": 1,
-          "skippedSeen": 1,
-          "sampleTitles": [
-            "人工智能与数据科学学院2026—2027学年郭沫若奖学金申请名单公示"
-          ],
+          "selectedCount": 0,
+          "skippedSeen": 2,
+          "sampleTitles": [],
           "warnings": []
         },
         {
@@ -177,7 +175,7 @@
           "status": "ok",
           "candidateCount": 24,
           "selectedCount": 1,
-          "skippedSeen": 0,
+          "skippedSeen": 1,
           "sampleTitles": [
             "2026年网络空间安全学院郭沫若奖学金候选人公示"
           ],
@@ -190,11 +188,10 @@
           "indexUrl": "https://sme.ustc.edu.cn/",
           "status": "ok",
           "candidateCount": 11,
-          "selectedCount": 2,
-          "skippedSeen": 3,
+          "selectedCount": 1,
+          "skippedSeen": 4,
           "sampleTitles": [
-            "我院三项芯片成果亮相2026亚洲固态电路大会（A-SSCC 2026）",
-            "集成电路学院关于2026年“郭沫若奖学金” 候选人评审结果的公示"
+            "芯途明辨，择向笃行——集成电路学院顺利举办大类分专业介绍会"
           ],
           "warnings": []
         },
@@ -218,9 +215,9 @@
           "status": "ok",
           "candidateCount": 14,
           "selectedCount": 1,
-          "skippedSeen": 4,
+          "skippedSeen": 5,
           "sampleTitles": [
-            "中国石油大学（北京）地球物理学院一行来我交流访问"
+            "我院接待蚌埠市吴安小学亲子研学团队"
           ],
           "warnings": []
         },
@@ -241,11 +238,13 @@
           "category": "departments",
           "type": "scrape",
           "indexUrl": "https://biox.ustc.edu.cn/",
-          "status": "empty",
+          "status": "ok",
           "candidateCount": 16,
-          "selectedCount": 0,
+          "selectedCount": 1,
           "skippedSeen": 4,
-          "sampleTitles": [],
+          "sampleTitles": [
+            "国家重点研发计划：“先进生物治疗技术”重点专项2026年度项目申报指南"
+          ],
           "warnings": []
         },
         {
@@ -256,9 +255,9 @@
           "status": "ok",
           "candidateCount": 24,
           "selectedCount": 1,
-          "skippedSeen": 2,
+          "skippedSeen": 3,
           "sampleTitles": [
-            "基金委通知：“脑机接口大模型解码算法研发及其在线应用”专项项目"
+            "国家重点研发计划：“中医药传承创新研究”重点专项2026年度项目申报指南征求意见"
           ],
           "warnings": []
         },
@@ -279,14 +278,11 @@
           "category": "departments",
           "type": "scrape",
           "indexUrl": "https://bme.ustc.edu.cn/",
-          "status": "ok",
+          "status": "empty",
           "candidateCount": 16,
-          "selectedCount": 2,
-          "skippedSeen": 4,
-          "sampleTitles": [
-            "中国科大生物医学工程学院发布开源RNA序列基础模型",
-            "生物医学工程名家讲坛|哈尔滨工程大学马平安教授应邀来我院开展学术讲座"
-          ],
+          "selectedCount": 0,
+          "skippedSeen": 6,
+          "sampleTitles": [],
           "warnings": []
         },
         {
@@ -361,8 +357,8 @@
           "selectedCount": 2,
           "skippedSeen": 9,
           "sampleTitles": [
-            "核科学技术学院2026级本科生开展主题实践活动",
-            "未来能源学院组织召开建设宣贯动员会"
+            "信笺寄情 秋叶传心 ——核科学技术学院开展秋冬主题书信与手工体验活动",
+            "中国科大承办核聚变领域跨学科人才转型培训班"
           ],
           "warnings": []
         },
@@ -419,16 +415,16 @@
           "status": "ok",
           "candidateCount": 24,
           "selectedCount": 1,
-          "skippedSeen": 7,
+          "skippedSeen": 6,
           "sampleTitles": [
-            "广东省2027年度选调优秀大学毕业生公告"
+            "西藏自治区2027年度定向选调应届优秀大学毕业生公告"
           ],
           "warnings": []
         }
       ]
     },
     "tech": {
-      "itemCount": 4,
+      "itemCount": 3,
       "okSources": 1,
       "emptySources": 0,
       "errorSources": 0,
@@ -441,19 +437,19 @@
           "indexUrl": "https://www.technologyreview.com/feed/",
           "status": "ok",
           "candidateCount": 10,
-          "selectedCount": 4,
-          "skippedSeen": 6,
+          "selectedCount": 3,
+          "skippedSeen": 7,
           "sampleTitles": [
-            "Building the next cognitive network",
-            "The Download: AI’s impacts on cryptography and medicine",
-            "Securing the enterprise with AI detection and response"
+            "How renewables can work together for cheaper power",
+            "The Download: Nvidia’s chip smuggling admission and the noise hurting animals",
+            "Roundtables: What’s Working, What’s Changing, What’s Next in 2027"
           ],
           "warnings": []
         }
       ]
     },
     "papers": {
-      "itemCount": 6,
+      "itemCount": 4,
       "okSources": 1,
       "emptySources": 0,
       "errorSources": 0,
@@ -466,12 +462,12 @@
           "indexUrl": "https://www.qbitai.com/feed",
           "status": "ok",
           "candidateCount": 10,
-          "selectedCount": 6,
-          "skippedSeen": 0,
+          "selectedCount": 4,
+          "skippedSeen": 6,
           "sampleTitles": [
-            "黄仁勋缺席GTC，英伟达照样放开源大招：旗舰开源模型更新，主攻Coding和Agent",
-            "万台无人车集体变身老司机！九识世界模型+VLA上车，专治马路“鬼探头”",
-            "让怪兽在游戏中跳“闪身步”，总共分几步？"
+            "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
+            "OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型",
+            "倒计时7天！一年一度的AI年度大戏，不要错过！"
           ],
           "warnings": []
         }
@@ -480,9 +476,9 @@
   },
   "summary": {
     "official": 8,
-    "departments": 19,
+    "departments": 15,
     "jobs": 1,
-    "tech": 4,
-    "papers": 6
+    "tech": 3,
+    "papers": 4
   }
 }
