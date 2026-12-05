@@ -1,12 +1,12 @@
 {
   "status": "ok",
   "mode": "generate",
-  "generatedAt": "2026-12-04T14:34:48.064Z",
+  "generatedAt": "2026-12-05T15:25:48.208Z",
   "categories": {
     "official": {
-      "itemCount": 6,
-      "okSources": 1,
-      "emptySources": 1,
+      "itemCount": 0,
+      "okSources": 0,
+      "emptySources": 2,
       "errorSources": 0,
       "sourceCount": 2,
       "sources": [
@@ -15,15 +15,11 @@
           "category": "official",
           "type": "scrape",
           "indexUrl": "https://news.ustc.edu.cn/",
-          "status": "ok",
+          "status": "empty",
           "candidateCount": 20,
-          "selectedCount": 6,
-          "skippedSeen": 12,
-          "sampleTitles": [
-            "计算机科学与技术学院白有辉老师荣获ACM ChinaSys新星奖",
-            "中国科大揭示锂离子电池反应异质性调控机制",
-            "【中国青年报】中国科大师生的“另一面”"
-          ],
+          "selectedCount": 0,
+          "skippedSeen": 18,
+          "sampleTitles": [],
           "warnings": []
         },
         {
@@ -41,10 +37,10 @@
       ]
     },
     "departments": {
-      "itemCount": 5,
-      "okSources": 2,
+      "itemCount": 6,
+      "okSources": 4,
       "emptySources": 13,
-      "errorSources": 12,
+      "errorSources": 10,
       "sourceCount": 27,
       "sources": [
         {
@@ -66,12 +62,11 @@
           "indexUrl": "https://math.ustc.edu.cn/",
           "status": "ok",
           "candidateCount": 24,
-          "selectedCount": 3,
-          "skippedSeen": 7,
+          "selectedCount": 2,
+          "skippedSeen": 10,
           "sampleTitles": [
-            "12-11【赵永强】Hofstadter's butterfly, spanning trees, and Thouless's bandwidth conjecture",
-            "12-04【刘 远】新楼312 代数方向系列报告",
-            "彭实戈院士做客瀚海数学大讲堂：AI时代的不确定性初探"
+            "12-04【李恩涵】新楼312 代数方向系列报告",
+            "郭沫若奖学金答辩通知"
           ],
           "warnings": []
         },
@@ -80,6 +75,21 @@
           "category": "departments",
           "type": "scrape",
           "indexUrl": "https://physics.ustc.edu.cn/",
+          "status": "ok",
+          "candidateCount": 15,
+          "selectedCount": 2,
+          "skippedSeen": 6,
+          "sampleTitles": [
+            "物理学院2026-2027学年郭沫若奖学金初评结果公示",
+            "物理学院教学工作指导委员会"
+          ],
+          "warnings": []
+        },
+        {
+          "name": "化学与材料科学学院",
+          "category": "departments",
+          "type": "scrape",
+          "indexUrl": "https://scms.ustc.edu.cn/",
           "status": "error",
           "candidateCount": 0,
           "selectedCount": 0,
@@ -89,29 +99,16 @@
           "error": "fetch failed"
         },
         {
-          "name": "化学与材料科学学院",
-          "category": "departments",
-          "type": "scrape",
-          "indexUrl": "https://scms.ustc.edu.cn/",
-          "status": "empty",
-          "candidateCount": 18,
-          "selectedCount": 0,
-          "skippedSeen": 0,
-          "sampleTitles": [],
-          "warnings": []
-        },
-        {
           "name": "工程科学学院",
           "category": "departments",
           "type": "scrape",
           "indexUrl": "https://ses.ustc.edu.cn/",
           "status": "ok",
           "candidateCount": 11,
-          "selectedCount": 2,
-          "skippedSeen": 8,
+          "selectedCount": 1,
+          "skippedSeen": 9,
           "sampleTitles": [
-            "工程与材料科学实验中心党支部开展“寻觉醒年代根脉，承两弹一星精神”主题党日活动",
-            "漫谈求学路，共赴远方途——2026级钱学森力学科技英才班第三期“力学微沙龙”活动顺利举行"
+            "走进江南红巷 感悟初心使命——钱学森力学科技英才班赴杭州开展主题团日活动"
           ],
           "warnings": []
         },
@@ -156,13 +153,12 @@
           "category": "departments",
           "type": "scrape",
           "indexUrl": "https://saids.ustc.edu.cn/",
-          "status": "error",
-          "candidateCount": 0,
+          "status": "empty",
+          "candidateCount": 24,
           "selectedCount": 0,
-          "skippedSeen": 0,
+          "skippedSeen": 2,
           "sampleTitles": [],
-          "warnings": [],
-          "error": "fetch failed"
+          "warnings": []
         },
         {
           "name": "网络空间安全学院",
@@ -182,13 +178,14 @@
           "category": "departments",
           "type": "scrape",
           "indexUrl": "https://sme.ustc.edu.cn/",
-          "status": "error",
-          "candidateCount": 0,
-          "selectedCount": 0,
-          "skippedSeen": 0,
-          "sampleTitles": [],
-          "warnings": [],
-          "error": "fetch failed"
+          "status": "ok",
+          "candidateCount": 11,
+          "selectedCount": 1,
+          "skippedSeen": 4,
+          "sampleTitles": [
+            "观红色光影，铸科创“芯”魂 ——光电子器件研究生党支部、宽禁带半导体研究生党支部开展主题党日活动"
+          ],
+          "warnings": []
         },
         {
           "name": "软件学院",
@@ -212,9 +209,7 @@
           "selectedCount": 0,
           "skippedSeen": 6,
           "sampleTitles": [],
-          "warnings": [
-            "http://ess.ustc.edu.cn/2026/1019/c41222a756305/page.htm: fetch failed"
-          ]
+          "warnings": []
         },
         {
           "name": "生命科学与医学部",
@@ -285,13 +280,12 @@
           "category": "departments",
           "type": "scrape",
           "indexUrl": "https://som.ustc.edu.cn/",
-          "status": "error",
-          "candidateCount": 0,
+          "status": "empty",
+          "candidateCount": 24,
           "selectedCount": 0,
           "skippedSeen": 0,
           "sampleTitles": [],
-          "warnings": [],
-          "error": "fetch failed"
+          "warnings": []
         },
         {
           "name": "公共事务学院",
@@ -311,12 +305,13 @@
           "category": "departments",
           "type": "scrape",
           "indexUrl": "https://hsss.ustc.edu.cn/",
-          "status": "empty",
-          "candidateCount": 15,
+          "status": "error",
+          "candidateCount": 0,
           "selectedCount": 0,
           "skippedSeen": 0,
           "sampleTitles": [],
-          "warnings": []
+          "warnings": [],
+          "error": "fetch failed"
         },
         {
           "name": "马克思主义学院",
@@ -417,9 +412,9 @@
       ]
     },
     "tech": {
-      "itemCount": 6,
-      "okSources": 1,
-      "emptySources": 0,
+      "itemCount": 0,
+      "okSources": 0,
+      "emptySources": 1,
       "errorSources": 0,
       "sourceCount": 1,
       "sources": [
@@ -428,15 +423,11 @@
           "category": "tech",
           "type": "rss",
           "indexUrl": "https://www.technologyreview.com/feed/",
-          "status": "ok",
+          "status": "empty",
           "candidateCount": 10,
-          "selectedCount": 6,
-          "skippedSeen": 0,
-          "sampleTitles": [
-            "The Download: Air-breathing satellites and AI’s drug industry takeover",
-            "Here’s how AI is hijacking the drug industry from the inside",
-            "Air-breathing engines are in a race for the lowest Earth orbits"
-          ],
+          "selectedCount": 0,
+          "skippedSeen": 10,
+          "sampleTitles": [],
           "warnings": []
         }
       ]
@@ -458,9 +449,9 @@
           "selectedCount": 6,
           "skippedSeen": 0,
           "sampleTitles": [
-            "奥特曼马斯克握手言和！Grok Build重获全系GPT-6",
-            "豆包工作AI同事来了！进通讯录、走审批，团队共用的领先形态长这样",
-            "SuperLink 2026|千位一线投资人齐聚北京，链接创投生态新机遇"
+            "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
+            "Claude预训练loss曲线公开！烧掉的算力远低预期",
+            "上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品"
           ],
           "warnings": []
         }
@@ -468,10 +459,10 @@
     }
   },
   "summary": {
-    "official": 6,
-    "departments": 5,
+    "official": 0,
+    "departments": 6,
     "jobs": 0,
-    "tech": 6,
+    "tech": 0,
     "papers": 6
   }
 }
