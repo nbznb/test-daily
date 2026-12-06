@@ -1,14 +1,5 @@
 {
   "seenItems": {
-    "departments:数学科学学院:https://math.ustc.edu.cn/2026/1105/c18822a758746/page.htm": 1795357425714,
-    "departments:生物医学工程学院:https://bme.ustc.edu.cn/2026/1106/c28110a758833/page.htm": 1795357482166,
-    "departments:生物医学工程学院:https://bme.ustc.edu.cn/2026/1105/c28110a758666/page.htm": 1795357482166,
-    "papers:QbitAI:https://www.qbitai.com/?p=511904": 1795357517696,
-    "papers:QbitAI:https://www.qbitai.com/?p=511870": 1795357517696,
-    "papers:QbitAI:https://www.qbitai.com/?p=511855": 1795357517696,
-    "papers:QbitAI:https://www.qbitai.com/?p=511849": 1795357517696,
-    "papers:QbitAI:https://www.qbitai.com/?p=511841": 1795357517696,
-    "papers:QbitAI:https://www.qbitai.com/?p=511830": 1795357517696,
     "official:USTC News:https://news.ustc.edu.cn/info/1056/97002.htm": 1795456109226,
     "official:USTC News:https://news.ustc.edu.cn/info/1048/97011.htm": 1795456109226,
     "official:USTC News:https://news.ustc.edu.cn/info/1056/96996.htm": 1795456109226,
@@ -254,6 +245,19 @@
     "papers:QbitAI:https://www.qbitai.com/?p=515519": 1796484440021,
     "papers:QbitAI:https://www.qbitai.com/?p=515507": 1796484440021,
     "papers:QbitAI:https://www.qbitai.com/?p=515458": 1796484440021,
-    "papers:QbitAI:https://www.qbitai.com/?p=515422": 1796484440021
+    "papers:QbitAI:https://www.qbitai.com/?p=515422": 1796484440021,
+    "official:USTC News:https://news.ustc.edu.cn/info/1049/96974.htm": 1796570893979,
+    "official:USTC Academic Affairs:https://www.teach.ustc.edu.cn/notice/notice-teaching/20700.html": 1796570900702,
+    "departments:物理学院:https://physics.ustc.edu.cn/2026/0414/c12975a726612/page.htm": 1796570912343,
+    "departments:信息科学技术学院:https://sist.ustc.edu.cn/2026/1120/c5142a760399/page.htm": 1796570923980,
+    "departments:生命科学与医学部:https://biomed.ustc.edu.cn/2026/1203/c34088a761594/page.htm": 1796570948310,
+    "departments:生命科学学院:https://biox.ustc.edu.cn/2026/1120/c24245a760402/page.htm": 1796570951536,
+    "departments:基础医学院:https://jcyx.ustc.edu.cn/2026/1120/c24382a760401/page.htm": 1796570954875,
+    "jobs:USTC Job Center:https://www.job.ustc.edu.cn/SelectedTrainee/info.aspx?itemid=11411": 1796570998988,
+    "jobs:USTC Job Center:https://www.job.ustc.edu.cn/SelectedTrainee/info.aspx?itemid=11412": 1796570998988,
+    "papers:QbitAI:https://www.qbitai.com/?p=515599": 1796571000565,
+    "papers:QbitAI:https://www.qbitai.com/?p=515585": 1796571000565,
+    "papers:QbitAI:https://www.qbitai.com/?p=515393": 1796571000565,
+    "papers:QbitAI:https://www.qbitai.com/?p=515122": 1796571000565
   }
 }
