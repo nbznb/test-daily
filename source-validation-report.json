@@ -1,12 +1,12 @@
 {
   "status": "ok",
   "mode": "generate",
-  "generatedAt": "2026-12-06T15:28:11.730Z",
+  "generatedAt": "2026-12-07T18:55:19.704Z",
   "categories": {
     "official": {
-      "itemCount": 2,
-      "okSources": 2,
-      "emptySources": 0,
+      "itemCount": 4,
+      "okSources": 1,
+      "emptySources": 1,
       "errorSources": 0,
       "sourceCount": 2,
       "sources": [
@@ -16,11 +16,13 @@
           "type": "scrape",
           "indexUrl": "https://news.ustc.edu.cn/",
           "status": "ok",
-          "candidateCount": 20,
-          "selectedCount": 1,
-          "skippedSeen": 17,
+          "candidateCount": 18,
+          "selectedCount": 4,
+          "skippedSeen": 12,
           "sampleTitles": [
-            "学校举办全体师生党员基本培训2026年第二次集中大课"
+            "学校举办“比亚迪·中国青年跑暨纪念‘一二·九’校园马拉松长跑”",
+            "中国科大在离子阱中展示类时安鲁效应",
+            "【安徽网】清晨，一群中国科大学子在酒泉“追”火箭"
           ],
           "warnings": []
         },
@@ -29,21 +31,19 @@
           "category": "official",
           "type": "scrape",
           "indexUrl": "https://www.teach.ustc.edu.cn/category/notice/notice-teaching",
-          "status": "ok",
+          "status": "empty",
           "candidateCount": 14,
-          "selectedCount": 1,
-          "skippedSeen": 3,
-          "sampleTitles": [
-            "关于2026年秋季学期本科生行政院系及专业调整工作通知"
-          ],
+          "selectedCount": 0,
+          "skippedSeen": 4,
+          "sampleTitles": [],
           "warnings": []
         }
       ]
     },
     "departments": {
-      "itemCount": 5,
-      "okSources": 5,
-      "emptySources": 20,
+      "itemCount": 9,
+      "okSources": 4,
+      "emptySources": 21,
       "errorSources": 2,
       "sourceCount": 27,
       "sources": [
@@ -64,11 +64,14 @@
           "category": "departments",
           "type": "scrape",
           "indexUrl": "https://math.ustc.edu.cn/",
-          "status": "empty",
+          "status": "ok",
           "candidateCount": 24,
-          "selectedCount": 0,
-          "skippedSeen": 12,
-          "sampleTitles": [],
+          "selectedCount": 2,
+          "skippedSeen": 10,
+          "sampleTitles": [
+            "12-16【Francois VIGNERON】中法班讨论班系列报告096",
+            "12-09【朱静勇】新楼308 偏微分方程系列报告"
+          ],
           "warnings": []
         },
         {
@@ -76,13 +79,11 @@
           "category": "departments",
           "type": "scrape",
           "indexUrl": "https://physics.ustc.edu.cn/",
-          "status": "ok",
+          "status": "empty",
           "candidateCount": 15,
-          "selectedCount": 1,
-          "skippedSeen": 7,
-          "sampleTitles": [
-            "物理学院2027年研究生招生博导信息"
-          ],
+          "selectedCount": 0,
+          "skippedSeen": 8,
+          "sampleTitles": [],
           "warnings": []
         },
         {
@@ -102,11 +103,15 @@
           "category": "departments",
           "type": "scrape",
           "indexUrl": "https://ses.ustc.edu.cn/",
-          "status": "empty",
+          "status": "ok",
           "candidateCount": 11,
-          "selectedCount": 0,
-          "skippedSeen": 10,
-          "sampleTitles": [],
+          "selectedCount": 3,
+          "skippedSeen": 7,
+          "sampleTitles": [
+            "2026级近代力学系硕士班举办“相遇科研，智迎未来”主题班会",
+            "精密测控技术研究生党支部开展“走进国仪量子”主题党日活动",
+            "我院“六有立心，五育润行”心理健康月活动顺利开展"
+          ],
           "warnings": []
         },
         {
@@ -126,13 +131,11 @@
           "category": "departments",
           "type": "scrape",
           "indexUrl": "https://sist.ustc.edu.cn/",
-          "status": "ok",
+          "status": "empty",
           "candidateCount": 4,
-          "selectedCount": 1,
-          "skippedSeen": 1,
-          "sampleTitles": [
-            "关于申报中国科学技术大学2026年度最美“六有”大学生的公示"
-          ],
+          "selectedCount": 0,
+          "skippedSeen": 2,
+          "sampleTitles": [],
           "warnings": []
         },
         {
@@ -200,11 +203,13 @@
           "category": "departments",
           "type": "scrape",
           "indexUrl": "https://ess.ustc.edu.cn/",
-          "status": "empty",
+          "status": "ok",
           "candidateCount": 15,
-          "selectedCount": 0,
+          "selectedCount": 1,
           "skippedSeen": 5,
-          "sampleTitles": [],
+          "sampleTitles": [
+            "校友陈凌研究员荣获何梁何利基金2026年度科学与技术进步奖"
+          ],
           "warnings": []
         },
         {
@@ -212,13 +217,11 @@
           "category": "departments",
           "type": "scrape",
           "indexUrl": "https://biomed.ustc.edu.cn/",
-          "status": "ok",
+          "status": "empty",
           "candidateCount": 24,
-          "selectedCount": 1,
-          "skippedSeen": 1,
-          "sampleTitles": [
-            "中国科大代表队在2026年国际基因工程机器大赛中荣获银牌"
-          ],
+          "selectedCount": 0,
+          "skippedSeen": 2,
+          "sampleTitles": [],
           "warnings": []
         },
         {
@@ -226,13 +229,11 @@
           "category": "departments",
           "type": "scrape",
           "indexUrl": "https://biox.ustc.edu.cn/",
-          "status": "ok",
+          "status": "empty",
           "candidateCount": 16,
-          "selectedCount": 1,
-          "skippedSeen": 3,
-          "sampleTitles": [
-            "弘扬遵义会议精神——生命科学与医学部党委组织开展2026年第二次集中学习"
-          ],
+          "selectedCount": 0,
+          "skippedSeen": 4,
+          "sampleTitles": [],
           "warnings": []
         },
         {
@@ -240,13 +241,11 @@
           "category": "departments",
           "type": "scrape",
           "indexUrl": "https://jcyx.ustc.edu.cn/",
-          "status": "ok",
+          "status": "empty",
           "candidateCount": 24,
-          "selectedCount": 1,
-          "skippedSeen": 2,
-          "sampleTitles": [
-            "弘扬遵义会议精神——生命科学与医学部党委组织开展2026年第二次集中学习"
-          ],
+          "selectedCount": 0,
+          "skippedSeen": 3,
+          "sampleTitles": [],
           "warnings": []
         },
         {
@@ -269,7 +268,7 @@
           "status": "empty",
           "candidateCount": 16,
           "selectedCount": 0,
-          "skippedSeen": 6,
+          "skippedSeen": 4,
           "sampleTitles": [],
           "warnings": []
         },
@@ -340,11 +339,15 @@
           "category": "departments",
           "type": "scrape",
           "indexUrl": "https://www.snst.ustc.edu.cn/",
-          "status": "empty",
-          "candidateCount": 15,
-          "selectedCount": 0,
-          "skippedSeen": 11,
-          "sampleTitles": [],
+          "status": "ok",
+          "candidateCount": 14,
+          "selectedCount": 3,
+          "skippedSeen": 7,
+          "sampleTitles": [
+            "超级陶粲装置关键技术攻关项目加速器分总体结题验收评审会顺利召开",
+            "甜蜜烘焙，暖心同行 ——核科学技术学院2023级本科2班开展心理健康月蛋糕DIY活动",
+            "关于彭常宏老师课题组博士学位论文开题、中期考核的公示"
+          ],
           "warnings": []
         },
         {
@@ -386,9 +389,9 @@
       ]
     },
     "jobs": {
-      "itemCount": 2,
-      "okSources": 1,
-      "emptySources": 0,
+      "itemCount": 0,
+      "okSources": 0,
+      "emptySources": 1,
       "errorSources": 0,
       "sourceCount": 1,
       "sources": [
@@ -397,22 +400,19 @@
           "category": "jobs",
           "type": "scrape",
           "indexUrl": "https://www.job.ustc.edu.cn/",
-          "status": "ok",
+          "status": "empty",
           "candidateCount": 24,
-          "selectedCount": 2,
-          "skippedSeen": 4,
-          "sampleTitles": [
-            "关于公布云南省2027年面向选定高校招录优秀毕业生笔试成绩等有关事项的通知",
-            "江西省2027年度选调应届优秀大学毕业生面试公告"
-          ],
+          "selectedCount": 0,
+          "skippedSeen": 6,
+          "sampleTitles": [],
           "warnings": []
         }
       ]
     },
     "tech": {
-      "itemCount": 0,
-      "okSources": 0,
-      "emptySources": 1,
+      "itemCount": 3,
+      "okSources": 1,
+      "emptySources": 0,
       "errorSources": 0,
       "sourceCount": 1,
       "sources": [
@@ -421,17 +421,21 @@
           "category": "tech",
           "type": "rss",
           "indexUrl": "https://www.technologyreview.com/feed/",
-          "status": "empty",
+          "status": "ok",
           "candidateCount": 10,
-          "selectedCount": 0,
-          "skippedSeen": 10,
-          "sampleTitles": [],
+          "selectedCount": 3,
+          "skippedSeen": 7,
+          "sampleTitles": [
+            "AI’s cryptography scare exposed a communication problem that isn’t going away",
+            "The Download: OpenAI’s chief scientist has an AI slowdown plan",
+            "OpenAI’s chief scientist: “We must establish a stopping point”"
+          ],
           "warnings": []
         }
       ]
     },
     "papers": {
-      "itemCount": 4,
+      "itemCount": 6,
       "okSources": 1,
       "emptySources": 0,
       "errorSources": 0,
@@ -444,12 +448,12 @@
           "indexUrl": "https://www.qbitai.com/feed",
           "status": "ok",
           "candidateCount": 10,
-          "selectedCount": 4,
-          "skippedSeen": 6,
+          "selectedCount": 6,
+          "skippedSeen": 0,
           "sampleTitles": [
-            "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness",
-            "黄仁勋，硅谷最后的古典CEO，站在二次出局路口",
-            "Claude之父：黄仁勋是个贪婪的人"
+            "高考志愿填报进入AI助理时代：一个AI如何串起升学规划全流程？",
+            "一张显卡即可实现实时证明，蚂蚁链开源零知识证明虚拟机",
+            "评测，正在成为端侧AI的“最后一公里”"
           ],
           "warnings": []
         }
@@ -457,10 +461,10 @@
     }
   },
   "summary": {
-    "official": 2,
-    "departments": 5,
-    "jobs": 2,
-    "tech": 0,
-    "papers": 4
+    "official": 4,
+    "departments": 9,
+    "jobs": 0,
+    "tech": 3,
+    "papers": 6
   }
 }
