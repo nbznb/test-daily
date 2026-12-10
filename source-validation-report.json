@@ -1,12 +1,12 @@
 {
   "status": "ok",
   "mode": "generate",
-  "generatedAt": "2026-12-09T20:23:12.773Z",
+  "generatedAt": "2026-12-10T22:15:43.594Z",
   "categories": {
     "official": {
-      "itemCount": 5,
-      "okSources": 1,
-      "emptySources": 1,
+      "itemCount": 3,
+      "okSources": 2,
+      "emptySources": 0,
       "errorSources": 0,
       "sourceCount": 2,
       "sources": [
@@ -17,12 +17,10 @@
           "indexUrl": "https://news.ustc.edu.cn/",
           "status": "ok",
           "candidateCount": 18,
-          "selectedCount": 5,
-          "skippedSeen": 11,
+          "selectedCount": 1,
+          "skippedSeen": 15,
           "sampleTitles": [
-            "“12·4”国家宪法日暨“宪法宣传周”系列活动举办",
-            "苏州高等研究院举行学习贯彻党的二十届五中全会精神宣讲报告会",
-            "中国科大累计供给词元突破10万亿 人工智能成为师生日常工具"
+            "校党委常务副书记蒋一列席少年班学院党总支委员会会议和党政联席会议"
           ],
           "warnings": []
         },
@@ -31,19 +29,22 @@
           "category": "official",
           "type": "scrape",
           "indexUrl": "https://www.teach.ustc.edu.cn/category/notice/notice-teaching",
-          "status": "empty",
+          "status": "ok",
           "candidateCount": 14,
-          "selectedCount": 0,
-          "skippedSeen": 4,
-          "sampleTitles": [],
+          "selectedCount": 2,
+          "skippedSeen": 2,
+          "sampleTitles": [
+            "关于2025秋和2026春开题的大学生研究计划结题答辩与学生选择成绩工作的通知",
+            "关于2026-2027学年大学生研究计划申报的通知"
+          ],
           "warnings": []
         }
       ]
     },
     "departments": {
-      "itemCount": 18,
-      "okSources": 9,
-      "emptySources": 15,
+      "itemCount": 6,
+      "okSources": 2,
+      "emptySources": 22,
       "errorSources": 3,
       "sourceCount": 27,
       "sources": [
@@ -52,14 +53,14 @@
           "category": "departments",
           "type": "scrape",
           "indexUrl": "https://sgy.ustc.edu.cn/",
-          "status": "ok",
+          "status": "empty",
           "candidateCount": 9,
-          "selectedCount": 1,
-          "skippedSeen": 4,
-          "sampleTitles": [
-            "中国科大家长论坛第十七届年会少年班学院分论坛顺利举行"
-          ],
-          "warnings": []
+          "selectedCount": 0,
+          "skippedSeen": 5,
+          "sampleTitles": [],
+          "warnings": [
+            "http://sgy.ustc.edu.cn/2024/0103/c37824a663453/page.htm: fetch failed"
+          ]
         },
         {
           "name": "数学科学学院",
@@ -69,11 +70,11 @@
           "status": "ok",
           "candidateCount": 24,
           "selectedCount": 3,
-          "skippedSeen": 8,
+          "skippedSeen": 9,
           "sampleTitles": [
-            "12-09【Pranav Kumar】五教5405 图上的几何与分析系列报告",
-            "12-10【Meysam Nassiri】五教5107 动力系统系列报告",
-            "12-11【徐子翔】新楼308 图论组合系列报告"
+            "探秘游戏产业，规划职业未来——数学科学学院师生赴网易互娱参观交流",
+            "12-15【夏必胜】腾讯会议 几何分析系列报告",
+            "中国科学技术大学统一身份认证"
           ],
           "warnings": []
         },
@@ -106,15 +107,11 @@
           "category": "departments",
           "type": "scrape",
           "indexUrl": "https://ses.ustc.edu.cn/",
-          "status": "ok",
+          "status": "empty",
           "candidateCount": 11,
-          "selectedCount": 3,
-          "skippedSeen": 7,
-          "sampleTitles": [
-            "新能源英才班、吴仲华英才班学生赴上海研学",
-            "2025级本科5班举办心理日活动",
-            "2025级本科4班召开科研引导与心理健康主题班会"
-          ],
+          "selectedCount": 0,
+          "skippedSeen": 9,
+          "sampleTitles": [],
           "warnings": []
         },
         {
@@ -134,13 +131,11 @@
           "category": "departments",
           "type": "scrape",
           "indexUrl": "https://sist.ustc.edu.cn/",
-          "status": "ok",
+          "status": "empty",
           "candidateCount": 4,
-          "selectedCount": 1,
-          "skippedSeen": 2,
-          "sampleTitles": [
-            "2026年中国科大信息科学营报名通知"
-          ],
+          "selectedCount": 0,
+          "skippedSeen": 3,
+          "sampleTitles": [],
           "warnings": []
         },
         {
@@ -184,16 +179,13 @@
           "category": "departments",
           "type": "scrape",
           "indexUrl": "https://sme.ustc.edu.cn/",
-          "status": "ok",
-          "candidateCount": 11,
-          "selectedCount": 3,
-          "skippedSeen": 2,
-          "sampleTitles": [
-            "奔跑敬历史，青春创“芯”篇——集成电路学院参加2026年“一二·九”校园马拉松",
-            "我院孙海定教授当选2027年美国光学学会会士（Optica Fellow）",
-            "凝“芯”聚力传薪火，“微”光成炬担使命——集成电路学院2025级本科班团支部开展主题团课学习"
-          ],
-          "warnings": []
+          "status": "error",
+          "candidateCount": 0,
+          "selectedCount": 0,
+          "skippedSeen": 0,
+          "sampleTitles": [],
+          "warnings": [],
+          "error": "fetch failed"
         },
         {
           "name": "软件学院",
@@ -212,11 +204,15 @@
           "category": "departments",
           "type": "scrape",
           "indexUrl": "https://ess.ustc.edu.cn/",
-          "status": "empty",
-          "candidateCount": 15,
-          "selectedCount": 0,
-          "skippedSeen": 6,
-          "sampleTitles": [],
+          "status": "ok",
+          "candidateCount": 19,
+          "selectedCount": 3,
+          "skippedSeen": 1,
+          "sampleTitles": [
+            "大气科学前沿论坛 第八十九期",
+            "大气科学前沿论坛 第九十一期",
+            "大气科学前沿论坛 第九十期"
+          ],
           "warnings": []
         },
         {
@@ -224,26 +220,23 @@
           "category": "departments",
           "type": "scrape",
           "indexUrl": "https://biomed.ustc.edu.cn/",
-          "status": "error",
-          "candidateCount": 0,
+          "status": "empty",
+          "candidateCount": 24,
           "selectedCount": 0,
-          "skippedSeen": 0,
+          "skippedSeen": 2,
           "sampleTitles": [],
-          "warnings": [],
-          "error": "fetch failed"
+          "warnings": []
         },
         {
           "name": "生命科学学院",
           "category": "departments",
           "type": "scrape",
           "indexUrl": "https://biox.ustc.edu.cn/",
-          "status": "ok",
+          "status": "empty",
           "candidateCount": 15,
-          "selectedCount": 1,
-          "skippedSeen": 1,
-          "sampleTitles": [
-            "中国科大代表队在2026年国际基因工程机器大赛中荣获银牌"
-          ],
+          "selectedCount": 0,
+          "skippedSeen": 2,
+          "sampleTitles": [],
           "warnings": []
         },
         {
@@ -251,13 +244,11 @@
           "category": "departments",
           "type": "scrape",
           "indexUrl": "https://jcyx.ustc.edu.cn/",
-          "status": "ok",
+          "status": "empty",
           "candidateCount": 24,
-          "selectedCount": 1,
-          "skippedSeen": 2,
-          "sampleTitles": [
-            "国家科技重大专项：癌症、心脑血管、呼吸和代谢性疾病防治研究专项2027年度中医领域补充立项项目申报指南"
-          ],
+          "selectedCount": 0,
+          "skippedSeen": 3,
+          "sampleTitles": [],
           "warnings": []
         },
         {
@@ -277,15 +268,11 @@
           "category": "departments",
           "type": "scrape",
           "indexUrl": "https://bme.ustc.edu.cn/",
-          "status": "ok",
+          "status": "empty",
           "candidateCount": 16,
-          "selectedCount": 3,
-          "skippedSeen": 3,
-          "sampleTitles": [
-            "2026.12.02 马汉彬教授 基于半导体阵列的数字微流控芯片及实验室智能",
-            "2026.12.11 范新建教授 微纳机器人研究",
-            "2026.12.4 肖国华博士 医疗科技的下一程：主动健康、平台创新与全球定义"
-          ],
+          "selectedCount": 0,
+          "skippedSeen": 6,
+          "sampleTitles": [],
           "warnings": []
         },
         {
@@ -355,14 +342,11 @@
           "category": "departments",
           "type": "scrape",
           "indexUrl": "https://www.snst.ustc.edu.cn/",
-          "status": "ok",
+          "status": "empty",
           "candidateCount": 15,
-          "selectedCount": 2,
-          "skippedSeen": 8,
-          "sampleTitles": [
-            "核科学技术学院2026级硕士班举行推优入党会议",
-            "关于吴征威、李弘老师课题组博士学位论文中期考核的公示"
-          ],
+          "selectedCount": 0,
+          "skippedSeen": 10,
+          "sampleTitles": [],
           "warnings": []
         },
         {
@@ -383,7 +367,7 @@
           "type": "scrape",
           "indexUrl": "https://see.ustc.edu.cn/",
           "status": "empty",
-          "candidateCount": 5,
+          "candidateCount": 6,
           "selectedCount": 0,
           "skippedSeen": 0,
           "sampleTitles": [],
@@ -404,9 +388,9 @@
       ]
     },
     "jobs": {
-      "itemCount": 0,
-      "okSources": 0,
-      "emptySources": 1,
+      "itemCount": 2,
+      "okSources": 1,
+      "emptySources": 0,
       "errorSources": 0,
       "sourceCount": 1,
       "sources": [
@@ -415,17 +399,20 @@
           "category": "jobs",
           "type": "scrape",
           "indexUrl": "https://www.job.ustc.edu.cn/",
-          "status": "empty",
+          "status": "ok",
           "candidateCount": 24,
-          "selectedCount": 0,
-          "skippedSeen": 6,
-          "sampleTitles": [],
+          "selectedCount": 2,
+          "skippedSeen": 4,
+          "sampleTitles": [
+            "海南省2027年度选调应届优秀大学毕业生公告",
+            "关于公布山东省2027年度第一批选调生招录体检考察人选名单的通知"
+          ],
           "warnings": []
         }
       ]
     },
     "tech": {
-      "itemCount": 3,
+      "itemCount": 2,
       "okSources": 1,
       "emptySources": 0,
       "errorSources": 0,
@@ -438,12 +425,11 @@
           "indexUrl": "https://www.technologyreview.com/feed/",
           "status": "ok",
           "candidateCount": 10,
-          "selectedCount": 3,
-          "skippedSeen": 7,
+          "selectedCount": 2,
+          "skippedSeen": 8,
           "sampleTitles": [
-            "A landmark report forecast AI doom by 2030. We checked if it’s on track",
-            "Fraud prevention as a catalyst for growth",
-            "The Download: AI maps the world, and reverse game theory"
+            "The Download: An AI doomsday forecast and the end of gas stations",
+            "The EV transition is coming. What happens to gas stations?"
           ],
           "warnings": []
         }
@@ -466,9 +452,9 @@
           "selectedCount": 6,
           "skippedSeen": 0,
           "sampleTitles": [
-            "国产灵巧手赛道跑出黑马！成立半年，在迪拜爆火！",
-            "抽卡自由了！15秒2K大片仅需2毛，秘塔把AI视频干到1分钱/秒",
-            "AI4S升温，传统超算与智算需要深度融合｜太初元碁@MEET2027"
+            "21位AI一线大牛在北京分享的年度认知，已被300万人围观",
+            "突发：黄仁勋年薪被降至1美元，奖金停发，新股票激励也没了",
+            "四大榜单登顶！国产触觉灵巧操作模型全栈开源，超越GPT-6 Astra与Fable 5.2"
           ],
           "warnings": []
         }
@@ -476,10 +462,10 @@
     }
   },
   "summary": {
-    "official": 5,
-    "departments": 18,
-    "jobs": 0,
-    "tech": 3,
+    "official": 3,
+    "departments": 6,
+    "jobs": 2,
+    "tech": 2,
     "papers": 6
   }
 }
