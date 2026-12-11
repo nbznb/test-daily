@@ -1,12 +1,12 @@
 {
   "status": "ok",
   "mode": "generate",
-  "generatedAt": "2026-12-10T22:15:43.594Z",
+  "generatedAt": "2026-12-11T23:08:02.284Z",
   "categories": {
     "official": {
-      "itemCount": 3,
-      "okSources": 2,
-      "emptySources": 0,
+      "itemCount": 1,
+      "okSources": 1,
+      "emptySources": 1,
       "errorSources": 0,
       "sourceCount": 2,
       "sources": [
@@ -16,11 +16,11 @@
           "type": "scrape",
           "indexUrl": "https://news.ustc.edu.cn/",
           "status": "ok",
-          "candidateCount": 18,
+          "candidateCount": 12,
           "selectedCount": 1,
-          "skippedSeen": 15,
+          "skippedSeen": 10,
           "sampleTitles": [
-            "校党委常务副书记蒋一列席少年班学院党总支委员会会议和党政联席会议"
+            "【科技日报】我国科研团队在量子纠错领域达到关键里程碑"
           ],
           "warnings": []
         },
@@ -29,22 +29,19 @@
           "category": "official",
           "type": "scrape",
           "indexUrl": "https://www.teach.ustc.edu.cn/category/notice/notice-teaching",
-          "status": "ok",
+          "status": "empty",
           "candidateCount": 14,
-          "selectedCount": 2,
-          "skippedSeen": 2,
-          "sampleTitles": [
-            "关于2025秋和2026春开题的大学生研究计划结题答辩与学生选择成绩工作的通知",
-            "关于2026-2027学年大学生研究计划申报的通知"
-          ],
+          "selectedCount": 0,
+          "skippedSeen": 4,
+          "sampleTitles": [],
           "warnings": []
         }
       ]
     },
     "departments": {
-      "itemCount": 6,
-      "okSources": 2,
-      "emptySources": 22,
+      "itemCount": 7,
+      "okSources": 5,
+      "emptySources": 19,
       "errorSources": 3,
       "sourceCount": 27,
       "sources": [
@@ -53,14 +50,14 @@
           "category": "departments",
           "type": "scrape",
           "indexUrl": "https://sgy.ustc.edu.cn/",
-          "status": "empty",
+          "status": "ok",
           "candidateCount": 9,
-          "selectedCount": 0,
+          "selectedCount": 1,
           "skippedSeen": 5,
-          "sampleTitles": [],
-          "warnings": [
-            "http://sgy.ustc.edu.cn/2024/0103/c37824a663453/page.htm: fetch failed"
-          ]
+          "sampleTitles": [
+            "少年班学院开展2026年秋季学期上海、苏州蔷薇访学活动"
+          ],
+          "warnings": []
         },
         {
           "name": "数学科学学院",
@@ -69,12 +66,10 @@
           "indexUrl": "https://math.ustc.edu.cn/",
           "status": "ok",
           "candidateCount": 24,
-          "selectedCount": 3,
-          "skippedSeen": 9,
+          "selectedCount": 1,
+          "skippedSeen": 11,
           "sampleTitles": [
-            "探秘游戏产业，规划职业未来——数学科学学院师生赴网易互娱参观交流",
-            "12-15【夏必胜】腾讯会议 几何分析系列报告",
-            "中国科学技术大学统一身份认证"
+            "12-16【黄飞敏】物质楼三楼报告厅 华罗庚讨论班系列报告"
           ],
           "warnings": []
         },
@@ -83,11 +78,13 @@
           "category": "departments",
           "type": "scrape",
           "indexUrl": "https://physics.ustc.edu.cn/",
-          "status": "empty",
-          "candidateCount": 15,
-          "selectedCount": 0,
-          "skippedSeen": 8,
-          "sampleTitles": [],
+          "status": "ok",
+          "candidateCount": 18,
+          "selectedCount": 1,
+          "skippedSeen": 6,
+          "sampleTitles": [
+            "中国科学技术大学物理学院管理岗位招聘启事"
+          ],
           "warnings": []
         },
         {
@@ -179,13 +176,12 @@
           "category": "departments",
           "type": "scrape",
           "indexUrl": "https://sme.ustc.edu.cn/",
-          "status": "error",
-          "candidateCount": 0,
+          "status": "empty",
+          "candidateCount": 11,
           "selectedCount": 0,
-          "skippedSeen": 0,
+          "skippedSeen": 4,
           "sampleTitles": [],
-          "warnings": [],
-          "error": "fetch failed"
+          "warnings": []
         },
         {
           "name": "软件学院",
@@ -205,13 +201,13 @@
           "type": "scrape",
           "indexUrl": "https://ess.ustc.edu.cn/",
           "status": "ok",
-          "candidateCount": 19,
+          "candidateCount": 20,
           "selectedCount": 3,
-          "skippedSeen": 1,
+          "skippedSeen": 4,
           "sampleTitles": [
-            "大气科学前沿论坛 第八十九期",
-            "大气科学前沿论坛 第九十一期",
-            "大气科学前沿论坛 第九十期"
+            "关于推荐2026年度地球和空间科学学院发展基金相关奖项候选人的通知",
+            "大气科学前沿论坛 第八十八期",
+            "中国科大家长论坛地空学院分论坛顺利举办"
           ],
           "warnings": []
         },
@@ -317,11 +313,13 @@
           "category": "departments",
           "type": "scrape",
           "indexUrl": "https://marx.ustc.edu.cn/",
-          "status": "empty",
-          "candidateCount": 24,
-          "selectedCount": 0,
+          "status": "ok",
+          "candidateCount": 22,
+          "selectedCount": 1,
           "skippedSeen": 0,
-          "sampleTitles": [],
+          "sampleTitles": [
+            "马克思主义学院开展“行访前沿地 研学启新知”主题团日暨访企拓岗活动"
+          ],
           "warnings": []
         },
         {
@@ -378,19 +376,20 @@
           "category": "departments",
           "type": "scrape",
           "indexUrl": "https://fbs.ustc.edu.cn/",
-          "status": "empty",
-          "candidateCount": 16,
+          "status": "error",
+          "candidateCount": 0,
           "selectedCount": 0,
           "skippedSeen": 0,
           "sampleTitles": [],
-          "warnings": []
+          "warnings": [],
+          "error": "HTTP 404"
         }
       ]
     },
     "jobs": {
-      "itemCount": 2,
-      "okSources": 1,
-      "emptySources": 0,
+      "itemCount": 0,
+      "okSources": 0,
+      "emptySources": 1,
       "errorSources": 0,
       "sourceCount": 1,
       "sources": [
@@ -399,20 +398,17 @@
           "category": "jobs",
           "type": "scrape",
           "indexUrl": "https://www.job.ustc.edu.cn/",
-          "status": "ok",
+          "status": "empty",
           "candidateCount": 24,
-          "selectedCount": 2,
-          "skippedSeen": 4,
-          "sampleTitles": [
-            "海南省2027年度选调应届优秀大学毕业生公告",
-            "关于公布山东省2027年度第一批选调生招录体检考察人选名单的通知"
-          ],
+          "selectedCount": 0,
+          "skippedSeen": 6,
+          "sampleTitles": [],
           "warnings": []
         }
       ]
     },
     "tech": {
-      "itemCount": 2,
+      "itemCount": 4,
       "okSources": 1,
       "emptySources": 0,
       "errorSources": 0,
@@ -425,11 +421,12 @@
           "indexUrl": "https://www.technologyreview.com/feed/",
           "status": "ok",
           "candidateCount": 10,
-          "selectedCount": 2,
-          "skippedSeen": 8,
+          "selectedCount": 4,
+          "skippedSeen": 6,
           "sampleTitles": [
-            "The Download: An AI doomsday forecast and the end of gas stations",
-            "The EV transition is coming. What happens to gas stations?"
+            "Why dim software factories are the way forward",
+            "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
+            "Four not-quite-breakthroughs that will shape 2027"
           ],
           "warnings": []
         }
@@ -452,9 +449,9 @@
           "selectedCount": 6,
           "skippedSeen": 0,
           "sampleTitles": [
-            "21位AI一线大牛在北京分享的年度认知，已被300万人围观",
-            "突发：黄仁勋年薪被降至1美元，奖金停发，新股票激励也没了",
-            "四大榜单登顶！国产触觉灵巧操作模型全栈开源，超越GPT-6 Astra与Fable 5.2"
+            "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的",
+            "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
+            "MiniMax还有高手！内部模型MIM，今起向科研机构分级开放"
           ],
           "warnings": []
         }
@@ -462,10 +459,10 @@
     }
   },
   "summary": {
-    "official": 3,
-    "departments": 6,
-    "jobs": 2,
-    "tech": 2,
+    "official": 1,
+    "departments": 7,
+    "jobs": 0,
+    "tech": 4,
     "papers": 6
   }
 }
