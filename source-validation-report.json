@@ -1,12 +1,12 @@
 {
   "status": "ok",
   "mode": "generate",
-  "generatedAt": "2026-12-11T23:08:02.284Z",
+  "generatedAt": "2026-12-12T21:53:23.482Z",
   "categories": {
     "official": {
-      "itemCount": 1,
-      "okSources": 1,
-      "emptySources": 1,
+      "itemCount": 0,
+      "okSources": 0,
+      "emptySources": 2,
       "errorSources": 0,
       "sourceCount": 2,
       "sources": [
@@ -15,13 +15,11 @@
           "category": "official",
           "type": "scrape",
           "indexUrl": "https://news.ustc.edu.cn/",
-          "status": "ok",
+          "status": "empty",
           "candidateCount": 12,
-          "selectedCount": 1,
-          "skippedSeen": 10,
-          "sampleTitles": [
-            "【科技日报】我国科研团队在量子纠错领域达到关键里程碑"
-          ],
+          "selectedCount": 0,
+          "skippedSeen": 11,
+          "sampleTitles": [],
           "warnings": []
         },
         {
@@ -39,9 +37,9 @@
       ]
     },
     "departments": {
-      "itemCount": 7,
-      "okSources": 5,
-      "emptySources": 19,
+      "itemCount": 3,
+      "okSources": 2,
+      "emptySources": 22,
       "errorSources": 3,
       "sourceCount": 27,
       "sources": [
@@ -50,13 +48,11 @@
           "category": "departments",
           "type": "scrape",
           "indexUrl": "https://sgy.ustc.edu.cn/",
-          "status": "ok",
+          "status": "empty",
           "candidateCount": 9,
-          "selectedCount": 1,
-          "skippedSeen": 5,
-          "sampleTitles": [
-            "少年班学院开展2026年秋季学期上海、苏州蔷薇访学活动"
-          ],
+          "selectedCount": 0,
+          "skippedSeen": 6,
+          "sampleTitles": [],
           "warnings": []
         },
         {
@@ -64,13 +60,11 @@
           "category": "departments",
           "type": "scrape",
           "indexUrl": "https://math.ustc.edu.cn/",
-          "status": "ok",
+          "status": "empty",
           "candidateCount": 24,
-          "selectedCount": 1,
-          "skippedSeen": 11,
-          "sampleTitles": [
-            "12-16【黄飞敏】物质楼三楼报告厅 华罗庚讨论班系列报告"
-          ],
+          "selectedCount": 0,
+          "skippedSeen": 12,
+          "sampleTitles": [],
           "warnings": []
         },
         {
@@ -78,13 +72,11 @@
           "category": "departments",
           "type": "scrape",
           "indexUrl": "https://physics.ustc.edu.cn/",
-          "status": "ok",
+          "status": "empty",
           "candidateCount": 18,
-          "selectedCount": 1,
-          "skippedSeen": 6,
-          "sampleTitles": [
-            "中国科学技术大学物理学院管理岗位招聘启事"
-          ],
+          "selectedCount": 0,
+          "skippedSeen": 7,
+          "sampleTitles": [],
           "warnings": []
         },
         {
@@ -200,15 +192,11 @@
           "category": "departments",
           "type": "scrape",
           "indexUrl": "https://ess.ustc.edu.cn/",
-          "status": "ok",
+          "status": "empty",
           "candidateCount": 20,
-          "selectedCount": 3,
-          "skippedSeen": 4,
-          "sampleTitles": [
-            "关于推荐2026年度地球和空间科学学院发展基金相关奖项候选人的通知",
-            "大气科学前沿论坛 第八十八期",
-            "中国科大家长论坛地空学院分论坛顺利举办"
-          ],
+          "selectedCount": 0,
+          "skippedSeen": 7,
+          "sampleTitles": [],
           "warnings": []
         },
         {
@@ -264,11 +252,13 @@
           "category": "departments",
           "type": "scrape",
           "indexUrl": "https://bme.ustc.edu.cn/",
-          "status": "empty",
+          "status": "ok",
           "candidateCount": 16,
-          "selectedCount": 0,
-          "skippedSeen": 6,
-          "sampleTitles": [],
+          "selectedCount": 1,
+          "skippedSeen": 5,
+          "sampleTitles": [
+            "走进科创殿堂，点亮科学梦想——中国科大生物医学工程学院开展小学生科普实践活动"
+          ],
           "warnings": []
         },
         {
@@ -313,13 +303,11 @@
           "category": "departments",
           "type": "scrape",
           "indexUrl": "https://marx.ustc.edu.cn/",
-          "status": "ok",
+          "status": "empty",
           "candidateCount": 22,
-          "selectedCount": 1,
-          "skippedSeen": 0,
-          "sampleTitles": [
-            "马克思主义学院开展“行访前沿地 研学启新知”主题团日暨访企拓岗活动"
-          ],
+          "selectedCount": 0,
+          "skippedSeen": 1,
+          "sampleTitles": [],
           "warnings": []
         },
         {
@@ -340,11 +328,14 @@
           "category": "departments",
           "type": "scrape",
           "indexUrl": "https://www.snst.ustc.edu.cn/",
-          "status": "empty",
+          "status": "ok",
           "candidateCount": 15,
-          "selectedCount": 0,
-          "skippedSeen": 10,
-          "sampleTitles": [],
+          "selectedCount": 2,
+          "skippedSeen": 8,
+          "sampleTitles": [
+            "多组学研究发现等离子体诱导肿瘤细胞死亡的新靶点",
+            "2026年辐射防护课题组硕博学位论文开题与中期答辩安排"
+          ],
           "warnings": []
         },
         {
@@ -408,9 +399,9 @@
       ]
     },
     "tech": {
-      "itemCount": 4,
-      "okSources": 1,
-      "emptySources": 0,
+      "itemCount": 0,
+      "okSources": 0,
+      "emptySources": 1,
       "errorSources": 0,
       "sourceCount": 1,
       "sources": [
@@ -419,21 +410,17 @@
           "category": "tech",
           "type": "rss",
           "indexUrl": "https://www.technologyreview.com/feed/",
-          "status": "ok",
+          "status": "empty",
           "candidateCount": 10,
-          "selectedCount": 4,
-          "skippedSeen": 6,
-          "sampleTitles": [
-            "Why dim software factories are the way forward",
-            "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
-            "Four not-quite-breakthroughs that will shape 2027"
-          ],
+          "selectedCount": 0,
+          "skippedSeen": 10,
+          "sampleTitles": [],
           "warnings": []
         }
       ]
     },
     "papers": {
-      "itemCount": 6,
+      "itemCount": 4,
       "okSources": 1,
       "emptySources": 0,
       "errorSources": 0,
@@ -446,12 +433,12 @@
           "indexUrl": "https://www.qbitai.com/feed",
           "status": "ok",
           "candidateCount": 10,
-          "selectedCount": 6,
-          "skippedSeen": 0,
+          "selectedCount": 4,
+          "skippedSeen": 6,
           "sampleTitles": [
-            "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的",
-            "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
-            "MiniMax还有高手！内部模型MIM，今起向科研机构分级开放"
+            "Qwen-SVG离大谱，连声音都能Coding了",
+            "通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027",
+            "听懂，正在成为端侧智能的“第一瓶颈”"
           ],
           "warnings": []
         }
@@ -459,10 +446,10 @@
     }
   },
   "summary": {
-    "official": 1,
-    "departments": 7,
+    "official": 0,
+    "departments": 3,
     "jobs": 0,
-    "tech": 4,
-    "papers": 6
+    "tech": 0,
+    "papers": 4
   }
 }

@@ -1,25 +1,5 @@
 {
   "seenItems": {
-    "official:USTC News:https://news.ustc.edu.cn/info/1055/96705.htm": 1795879125901,
-    "official:USTC News:https://news.ustc.edu.cn/info/1049/96916.htm": 1795879125901,
-    "official:USTC Academic Affairs:https://www.teach.ustc.edu.cn/notice/notice-teaching/20690.html": 1795879137151,
-    "departments:数学科学学院:https://math.ustc.edu.cn/2026/1113/c18822a759649/page.htm": 1795879143722,
-    "departments:数学科学学院:https://math.ustc.edu.cn/2026/1113/c18822a759650/page.htm": 1795879143722,
-    "departments:物理学院:http://physics.ustc.edu.cn/2010/1014/c3615a37147/page.htm": 1795879148263,
-    "departments:物理学院:http://physics.ustc.edu.cn/2018/1217/c17452a366242/page.htm": 1795879148263,
-    "departments:工程科学学院:https://ses.ustc.edu.cn/2026/1113/c1654a759617/page.htm": 1795879157617,
-    "departments:工程科学学院:https://ses.ustc.edu.cn/2026/1113/c1654a759693/page.htm": 1795879157617,
-    "departments:信息科学技术学院:https://sist.ustc.edu.cn/2026/1113/c5142a759640/page.htm": 1795879161843,
-    "departments:微电子学院:https://sme.ustc.edu.cn/2026/1110/c31026a759145/page.htm": 1795879183116,
-    "departments:微电子学院:https://sme.ustc.edu.cn/2026/1113/c31026a759612/page.htm": 1795879183116,
-    "departments:地球和空间科学学院:https://ess.ustc.edu.cn/2026/1102/c40033a758168/page.htm": 1795879191530,
-    "departments:生命科学与医学部:https://biomed.ustc.edu.cn/2026/1113/c24071a759635/page.htm": 1795879196097,
-    "departments:核科学技术学院:https://www.snst.ustc.edu.cn/2025/0627/c42060a758175/page.htm": 1795879229960,
-    "papers:QbitAI:https://www.qbitai.com/?p=513535": 1795879258269,
-    "papers:QbitAI:https://www.qbitai.com/?p=513507": 1795879258269,
-    "papers:QbitAI:https://www.qbitai.com/?p=513484": 1795879258269,
-    "papers:QbitAI:https://www.qbitai.com/?p=513463": 1795879258269,
-    "papers:QbitAI:https://www.qbitai.com/?p=513428": 1795879258269,
     "official:USTC News:https://news.ustc.edu.cn/info/1049/96902.htm": 1795965675562,
     "departments:工程科学学院:https://ses.ustc.edu.cn/2026/1129/c1654a761044/page.htm": 1795965692502,
     "papers:QbitAI:https://www.qbitai.com/?p=513767": 1795965739640,
@@ -262,6 +242,13 @@
     "papers:QbitAI:https://www.qbitai.com/?p=516558": 1797030611539,
     "papers:QbitAI:https://www.qbitai.com/?p=516554": 1797030611539,
     "papers:QbitAI:https://www.qbitai.com/?p=516549": 1797030611539,
-    "papers:QbitAI:https://www.qbitai.com/?p=516523": 1797030611539
+    "papers:QbitAI:https://www.qbitai.com/?p=516523": 1797030611539,
+    "departments:生物医学工程学院:https://bme.ustc.edu.cn/2026/1116/c28110a759804/page.htm": 1797112477643,
+    "departments:核科学技术学院:https://www.snst.ustc.edu.cn/2026/0809/c42059a751286/page.htm": 1797112495664,
+    "departments:核科学技术学院:https://www.snst.ustc.edu.cn/2026/1126/c42060a760928/page.htm": 1797112495664,
+    "papers:QbitAI:https://www.qbitai.com/?p=516721": 1797112520317,
+    "papers:QbitAI:https://www.qbitai.com/?p=516713": 1797112520317,
+    "papers:QbitAI:https://www.qbitai.com/?p=516705": 1797112520317,
+    "papers:QbitAI:https://www.qbitai.com/?p=516677": 1797112520317
   }
 }
