@@ -1,12 +1,12 @@
 {
   "status": "ok",
   "mode": "generate",
-  "generatedAt": "2026-12-12T21:53:23.482Z",
+  "generatedAt": "2026-12-13T21:10:58.145Z",
   "categories": {
     "official": {
-      "itemCount": 0,
-      "okSources": 0,
-      "emptySources": 2,
+      "itemCount": 2,
+      "okSources": 2,
+      "emptySources": 0,
       "errorSources": 0,
       "sourceCount": 2,
       "sources": [
@@ -15,11 +15,13 @@
           "category": "official",
           "type": "scrape",
           "indexUrl": "https://news.ustc.edu.cn/",
-          "status": "empty",
+          "status": "ok",
           "candidateCount": 12,
-          "selectedCount": 0,
-          "skippedSeen": 11,
-          "sampleTitles": [],
+          "selectedCount": 1,
+          "skippedSeen": 10,
+          "sampleTitles": [
+            "中央第五巡视组巡视中国科学技术大学党委工作动员会召开"
+          ],
           "warnings": []
         },
         {
@@ -27,19 +29,21 @@
           "category": "official",
           "type": "scrape",
           "indexUrl": "https://www.teach.ustc.edu.cn/category/notice/notice-teaching",
-          "status": "empty",
+          "status": "ok",
           "candidateCount": 14,
-          "selectedCount": 0,
-          "skippedSeen": 4,
-          "sampleTitles": [],
+          "selectedCount": 1,
+          "skippedSeen": 3,
+          "sampleTitles": [
+            "关于2026秋季学期本科生竞赛成果申报及成绩选择的通知"
+          ],
           "warnings": []
         }
       ]
     },
     "departments": {
-      "itemCount": 3,
-      "okSources": 2,
-      "emptySources": 22,
+      "itemCount": 5,
+      "okSources": 4,
+      "emptySources": 20,
       "errorSources": 3,
       "sourceCount": 27,
       "sources": [
@@ -60,11 +64,13 @@
           "category": "departments",
           "type": "scrape",
           "indexUrl": "https://math.ustc.edu.cn/",
-          "status": "empty",
+          "status": "ok",
           "candidateCount": 24,
-          "selectedCount": 0,
-          "skippedSeen": 12,
-          "sampleTitles": [],
+          "selectedCount": 1,
+          "skippedSeen": 11,
+          "sampleTitles": [
+            "12-14【向子卿】五教5106 图论组合系列报告"
+          ],
           "warnings": []
         },
         {
@@ -72,11 +78,14 @@
           "category": "departments",
           "type": "scrape",
           "indexUrl": "https://physics.ustc.edu.cn/",
-          "status": "empty",
+          "status": "ok",
           "candidateCount": 18,
-          "selectedCount": 0,
-          "skippedSeen": 7,
-          "sampleTitles": [],
+          "selectedCount": 2,
+          "skippedSeen": 5,
+          "sampleTitles": [
+            "物理实验教学中心概况",
+            "工程与应用物理系概况"
+          ],
           "warnings": []
         },
         {
@@ -120,11 +129,13 @@
           "category": "departments",
           "type": "scrape",
           "indexUrl": "https://sist.ustc.edu.cn/",
-          "status": "empty",
+          "status": "ok",
           "candidateCount": 4,
-          "selectedCount": 0,
-          "skippedSeen": 3,
-          "sampleTitles": [],
+          "selectedCount": 1,
+          "skippedSeen": 2,
+          "sampleTitles": [
+            "信息科学技术学院2026年郭沫若奖学金候选人名单公示"
+          ],
           "warnings": []
         },
         {
@@ -207,7 +218,7 @@
           "status": "empty",
           "candidateCount": 24,
           "selectedCount": 0,
-          "skippedSeen": 2,
+          "skippedSeen": 1,
           "sampleTitles": [],
           "warnings": []
         },
@@ -252,13 +263,11 @@
           "category": "departments",
           "type": "scrape",
           "indexUrl": "https://bme.ustc.edu.cn/",
-          "status": "ok",
+          "status": "empty",
           "candidateCount": 16,
-          "selectedCount": 1,
-          "skippedSeen": 5,
-          "sampleTitles": [
-            "走进科创殿堂，点亮科学梦想——中国科大生物医学工程学院开展小学生科普实践活动"
-          ],
+          "selectedCount": 0,
+          "skippedSeen": 6,
+          "sampleTitles": [],
           "warnings": []
         },
         {
@@ -330,11 +339,10 @@
           "indexUrl": "https://www.snst.ustc.edu.cn/",
           "status": "ok",
           "candidateCount": 15,
-          "selectedCount": 2,
-          "skippedSeen": 8,
+          "selectedCount": 1,
+          "skippedSeen": 9,
           "sampleTitles": [
-            "多组学研究发现等离子体诱导肿瘤细胞死亡的新靶点",
-            "2026年辐射防护课题组硕博学位论文开题与中期答辩安排"
+            "学院领导值班安排"
           ],
           "warnings": []
         },
@@ -378,9 +386,9 @@
       ]
     },
     "jobs": {
-      "itemCount": 0,
-      "okSources": 0,
-      "emptySources": 1,
+      "itemCount": 1,
+      "okSources": 1,
+      "emptySources": 0,
       "errorSources": 0,
       "sourceCount": 1,
       "sources": [
@@ -389,11 +397,13 @@
           "category": "jobs",
           "type": "scrape",
           "indexUrl": "https://www.job.ustc.edu.cn/",
-          "status": "empty",
+          "status": "ok",
           "candidateCount": 24,
-          "selectedCount": 0,
-          "skippedSeen": 6,
-          "sampleTitles": [],
+          "selectedCount": 1,
+          "skippedSeen": 5,
+          "sampleTitles": [
+            "2027 年度陕西省面向中国科学技术大学招录选调生公告"
+          ],
           "warnings": []
         }
       ]
@@ -420,7 +430,7 @@
       ]
     },
     "papers": {
-      "itemCount": 4,
+      "itemCount": 6,
       "okSources": 1,
       "emptySources": 0,
       "errorSources": 0,
@@ -433,12 +443,12 @@
           "indexUrl": "https://www.qbitai.com/feed",
           "status": "ok",
           "candidateCount": 10,
-          "selectedCount": 4,
-          "skippedSeen": 6,
+          "selectedCount": 6,
+          "skippedSeen": 0,
           "sampleTitles": [
-            "Qwen-SVG离大谱，连声音都能Coding了",
-            "通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027",
-            "听懂，正在成为端侧智能的“第一瓶颈”"
+            "2026年度AI十大趋势发布｜量子位智库",
+            "经典算力撞上“物理墙”，算力的下一场破局必须回到物理底层丨相干科技金贻荣@MEET2027",
+            "采用异构混推方案，性价比最高能达到海外主流算力方案的3倍｜商汤大装置宣善明@MEET2027"
           ],
           "warnings": []
         }
@@ -446,10 +456,10 @@
     }
   },
   "summary": {
-    "official": 0,
-    "departments": 3,
-    "jobs": 0,
+    "official": 2,
+    "departments": 5,
+    "jobs": 1,
     "tech": 0,
-    "papers": 4
+    "papers": 6
   }
 }
