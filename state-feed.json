@@ -1,18 +1,5 @@
 {
   "seenItems": {
-    "departments:地球和空间科学学院:https://ess.ustc.edu.cn/2026/1130/c40033a761157/page.htm": 1796064727306,
-    "departments:生命科学学院:https://biox.ustc.edu.cn/2026/1029/c24360a757830/page.htm": 1796064734295,
-    "tech:MIT Technology Review:https://www.technologyreview.com/?p=1150179": 1796064778339,
-    "tech:MIT Technology Review:https://www.technologyreview.com/?p=1150115": 1796064778339,
-    "tech:MIT Technology Review:https://www.technologyreview.com/?p=1150009": 1796064778339,
-    "tech:MIT Technology Review:https://www.technologyreview.com/?p=1148915": 1796064778339,
-    "tech:MIT Technology Review:https://www.technologyreview.com/?p=1149877": 1796064778339,
-    "papers:QbitAI:https://www.qbitai.com/?p=513962": 1796064780675,
-    "papers:QbitAI:https://www.qbitai.com/?p=513919": 1796064780675,
-    "papers:QbitAI:https://www.qbitai.com/?p=513915": 1796064780675,
-    "papers:QbitAI:https://www.qbitai.com/?p=513878": 1796064780675,
-    "papers:QbitAI:https://www.qbitai.com/?p=513872": 1796064780675,
-    "papers:QbitAI:https://www.qbitai.com/?p=513865": 1796064780675,
     "official:USTC News:https://news.ustc.edu.cn/info/1047/97094.htm": 1796176246244,
     "official:USTC News:https://news.ustc.edu.cn/info/1048/97117.htm": 1796176246244,
     "official:USTC News:https://news.ustc.edu.cn/info/1056/97108.htm": 1796176246244,
@@ -255,6 +242,16 @@
     "papers:QbitAI:https://www.qbitai.com/?p=516849": 1797196388522,
     "papers:QbitAI:https://www.qbitai.com/?p=516837": 1797196388522,
     "papers:QbitAI:https://www.qbitai.com/?p=516815": 1797196388523,
-    "papers:QbitAI:https://www.qbitai.com/?p=516751": 1797196388523
+    "papers:QbitAI:https://www.qbitai.com/?p=516751": 1797196388523,
+    "departments:生物医学工程学院:https://bme.ustc.edu.cn/2026/1127/c28110a760983/page.htm": 1797297064232,
+    "tech:MIT Technology Review:https://www.technologyreview.com/?p=1152838": 1797297071340,
+    "tech:MIT Technology Review:https://www.technologyreview.com/?p=1152778": 1797297071340,
+    "tech:MIT Technology Review:https://www.technologyreview.com/?p=1152751": 1797297071340,
+    "papers:QbitAI:https://www.qbitai.com/?p=517230": 1797297072825,
+    "papers:QbitAI:https://www.qbitai.com/?p=517224": 1797297072825,
+    "papers:QbitAI:https://www.qbitai.com/?p=517194": 1797297072825,
+    "papers:QbitAI:https://www.qbitai.com/?p=517193": 1797297072825,
+    "papers:QbitAI:https://www.qbitai.com/?p=517161": 1797297072825,
+    "papers:QbitAI:https://www.qbitai.com/?p=517135": 1797297072826
   }
 }
