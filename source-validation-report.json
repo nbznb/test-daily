@@ -1,13 +1,13 @@
 {
   "status": "ok",
   "mode": "generate",
-  "generatedAt": "2026-12-16T02:06:40.307Z",
+  "generatedAt": "2026-12-16T16:56:28.331Z",
   "categories": {
     "official": {
-      "itemCount": 2,
+      "itemCount": 8,
       "okSources": 1,
-      "emptySources": 0,
-      "errorSources": 1,
+      "emptySources": 1,
+      "errorSources": 0,
       "sourceCount": 2,
       "sources": [
         {
@@ -15,35 +15,35 @@
           "category": "official",
           "type": "scrape",
           "indexUrl": "https://news.ustc.edu.cn/",
-          "status": "error",
-          "candidateCount": 0,
-          "selectedCount": 0,
-          "skippedSeen": 0,
-          "sampleTitles": [],
-          "warnings": [],
-          "error": "fetch failed"
+          "status": "ok",
+          "candidateCount": 15,
+          "selectedCount": 8,
+          "skippedSeen": 5,
+          "sampleTitles": [
+            "我国学者固态钍核光钟研究成果入选2026年国际物理学重大进展",
+            "中国科大提出多模态谱学驱动的分子三维结构解析方法",
+            "第二十四期“瀚海师生行”活动顺利举办"
+          ],
+          "warnings": []
         },
         {
           "name": "USTC Academic Affairs",
           "category": "official",
           "type": "scrape",
           "indexUrl": "https://www.teach.ustc.edu.cn/category/notice/notice-teaching",
-          "status": "ok",
+          "status": "empty",
           "candidateCount": 14,
-          "selectedCount": 2,
-          "skippedSeen": 4,
-          "sampleTitles": [
-            "关于举办第七届全国高校教师教学创新大赛校赛的通知",
-            "关于2026年秋季学期本科生课程期末评教的通知"
-          ],
+          "selectedCount": 0,
+          "skippedSeen": 6,
+          "sampleTitles": [],
           "warnings": []
         }
       ]
     },
     "departments": {
-      "itemCount": 15,
-      "okSources": 9,
-      "emptySources": 15,
+      "itemCount": 13,
+      "okSources": 8,
+      "emptySources": 16,
       "errorSources": 3,
       "sourceCount": 27,
       "sources": [
@@ -54,10 +54,11 @@
           "indexUrl": "https://sgy.ustc.edu.cn/",
           "status": "ok",
           "candidateCount": 9,
-          "selectedCount": 1,
-          "skippedSeen": 6,
+          "selectedCount": 2,
+          "skippedSeen": 4,
           "sampleTitles": [
-            "首届物理智能开放黑客松圆满举办"
+            "少年班论坛聚焦科学智能——江俊教授从机器化学家视角谈挑战与机遇",
+            "关于2026-2027学年郭沫若奖学金初评结果的公示"
           ],
           "warnings": []
         },
@@ -68,12 +69,11 @@
           "indexUrl": "https://math.ustc.edu.cn/",
           "status": "ok",
           "candidateCount": 24,
-          "selectedCount": 3,
-          "skippedSeen": 8,
+          "selectedCount": 2,
+          "skippedSeen": 10,
           "sampleTitles": [
-            "12-23【Bernhard KELLER】五教5106 中法班讨论班系列报告098",
-            "12-18【周 风】五教5406 中法班讨论班系列报告097",
-            "12-16【李文博】五教5307 图上的几何与分析系列报告"
+            "12-23【汪偲涵】五教5104 从数学到决策科学：运筹管理中的数学建模与优化",
+            "12-16【王首达】五教5307 图上的几何与分析系列报告"
           ],
           "warnings": []
         },
@@ -82,13 +82,11 @@
           "category": "departments",
           "type": "scrape",
           "indexUrl": "https://physics.ustc.edu.cn/",
-          "status": "ok",
+          "status": "empty",
           "candidateCount": 17,
-          "selectedCount": 1,
-          "skippedSeen": 7,
-          "sampleTitles": [
-            "中国科学技术大学物理学院2027年博士研究生招生实施办法"
-          ],
+          "selectedCount": 0,
+          "skippedSeen": 8,
+          "sampleTitles": [],
           "warnings": []
         },
         {
@@ -109,12 +107,11 @@
           "type": "scrape",
           "indexUrl": "https://ses.ustc.edu.cn/",
           "status": "ok",
-          "candidateCount": 11,
-          "selectedCount": 2,
-          "skippedSeen": 7,
+          "candidateCount": 10,
+          "selectedCount": 1,
+          "skippedSeen": 8,
           "sampleTitles": [
-            "铭记历史祈和平 吾辈自强向未来 ——2026级本科7班开展南京大屠杀死难者国家公祭日主题实践活动",
-            "2025级本科5班举办非遗扎染主题团日活动"
+            "实验流体研究生党支部开展\"痕迹意识与科研诚信\"主题党日活动"
           ],
           "warnings": []
         },
@@ -159,11 +156,13 @@
           "category": "departments",
           "type": "scrape",
           "indexUrl": "https://saids.ustc.edu.cn/",
-          "status": "empty",
+          "status": "ok",
           "candidateCount": 24,
-          "selectedCount": 0,
-          "skippedSeen": 1,
-          "sampleTitles": [],
+          "selectedCount": 1,
+          "skippedSeen": 0,
+          "sampleTitles": [
+            "人工智能与数据科学学院2026—2027学年郭沫若奖学金申请名单公示"
+          ],
           "warnings": []
         },
         {
@@ -173,10 +172,11 @@
           "indexUrl": "https://cybersec.ustc.edu.cn/",
           "status": "ok",
           "candidateCount": 24,
-          "selectedCount": 1,
+          "selectedCount": 2,
           "skippedSeen": 2,
           "sampleTitles": [
-            "中国科大团队荣获ACM CoNEXT 2026唯一最佳论文奖"
+            "关于拟对陈克磊、陈涛等2名研究生进行退学处理的公告",
+            "2026年网络空间安全学院郭沫若奖学金推荐人选公示"
           ],
           "warnings": []
         },
@@ -185,13 +185,11 @@
           "category": "departments",
           "type": "scrape",
           "indexUrl": "https://sme.ustc.edu.cn/",
-          "status": "ok",
+          "status": "empty",
           "candidateCount": 11,
-          "selectedCount": 1,
-          "skippedSeen": 3,
-          "sampleTitles": [
-            "在庐江汤池追寻“铁军”足迹 ——智能微纳器件研究生党支部开展“传承铁军精神”主题党日活动"
-          ],
+          "selectedCount": 0,
+          "skippedSeen": 4,
+          "sampleTitles": [],
           "warnings": []
         },
         {
@@ -223,13 +221,11 @@
           "category": "departments",
           "type": "scrape",
           "indexUrl": "https://biomed.ustc.edu.cn/",
-          "status": "ok",
+          "status": "empty",
           "candidateCount": 24,
-          "selectedCount": 1,
-          "skippedSeen": 1,
-          "sampleTitles": [
-            "痕迹映初心 联建砺使命——生医部师生党支部联合开展《神探之痕迹》观影活动"
-          ],
+          "selectedCount": 0,
+          "skippedSeen": 2,
+          "sampleTitles": [],
           "warnings": []
         },
         {
@@ -237,11 +233,14 @@
           "category": "departments",
           "type": "scrape",
           "indexUrl": "https://biox.ustc.edu.cn/",
-          "status": "empty",
+          "status": "ok",
           "candidateCount": 15,
-          "selectedCount": 0,
+          "selectedCount": 2,
           "skippedSeen": 2,
-          "sampleTitles": [],
+          "sampleTitles": [
+            "“细胞集群形成与调控机制”2026年度学术交流研讨会顺利召开",
+            "痕迹映初心 联建砺使命——生医部师生党支部联合开展《神探之痕迹》观影活动"
+          ],
           "warnings": []
         },
         {
@@ -249,11 +248,14 @@
           "category": "departments",
           "type": "scrape",
           "indexUrl": "https://jcyx.ustc.edu.cn/",
-          "status": "empty",
+          "status": "ok",
           "candidateCount": 24,
-          "selectedCount": 0,
-          "skippedSeen": 3,
-          "sampleTitles": [],
+          "selectedCount": 2,
+          "skippedSeen": 2,
+          "sampleTitles": [
+            "国家重点研发计划：“高端医学影像设备创新”重点专项2026年度公开项目申报指南",
+            "痕迹映初心 联建砺使命——生医部师生党支部联合开展《神探之痕迹》观影活动"
+          ],
           "warnings": []
         },
         {
@@ -276,7 +278,7 @@
           "status": "empty",
           "candidateCount": 16,
           "selectedCount": 0,
-          "skippedSeen": 7,
+          "skippedSeen": 5,
           "sampleTitles": [],
           "warnings": []
         },
@@ -322,14 +324,11 @@
           "category": "departments",
           "type": "scrape",
           "indexUrl": "https://marx.ustc.edu.cn/",
-          "status": "ok",
+          "status": "empty",
           "candidateCount": 23,
-          "selectedCount": 2,
-          "skippedSeen": 1,
-          "sampleTitles": [
-            "马克思主义学院举办研究生学习科研与就业指导交流会",
-            "探源革命史脉，赓续长征精神——王稼祥故居纪念馆实践研学联合主题团日活动"
-          ],
+          "selectedCount": 0,
+          "skippedSeen": 3,
+          "sampleTitles": [],
           "warnings": []
         },
         {
@@ -352,12 +351,10 @@
           "indexUrl": "https://www.snst.ustc.edu.cn/",
           "status": "ok",
           "candidateCount": 16,
-          "selectedCount": 3,
-          "skippedSeen": 8,
+          "selectedCount": 1,
+          "skippedSeen": 9,
           "sampleTitles": [
-            "核科学技术学院成功举办本科生科研实践交流会",
-            "“六有”立心 五育润行 —— 核科学技术学院2026级本科1班与2024级本科2班联合开展心理健康教育活动",
-            "关于中国科学技术大学2026-2027学年郭沫若奖学金核科学技术学院拟推荐人选的公示"
+            "关于贾青老师课题组博士学位论文开题的公示"
           ],
           "warnings": []
         },
@@ -401,7 +398,7 @@
       ]
     },
     "jobs": {
-      "itemCount": 2,
+      "itemCount": 1,
       "okSources": 1,
       "emptySources": 0,
       "errorSources": 0,
@@ -414,18 +411,17 @@
           "indexUrl": "https://www.job.ustc.edu.cn/",
           "status": "ok",
           "candidateCount": 24,
-          "selectedCount": 2,
-          "skippedSeen": 5,
+          "selectedCount": 1,
+          "skippedSeen": 6,
           "sampleTitles": [
-            "山西省2027年面向中国科学技术大学选调优秀高校毕业生公告",
-            "青岛市2027年“青选计划”公告"
+            "广东省2027年度选调优秀大学毕业生公告"
           ],
           "warnings": []
         }
       ]
     },
     "tech": {
-      "itemCount": 2,
+      "itemCount": 5,
       "okSources": 1,
       "emptySources": 0,
       "errorSources": 0,
@@ -438,18 +434,19 @@
           "indexUrl": "https://www.technologyreview.com/feed/",
           "status": "ok",
           "candidateCount": 10,
-          "selectedCount": 2,
-          "skippedSeen": 8,
+          "selectedCount": 5,
+          "skippedSeen": 5,
           "sampleTitles": [
-            "The Download: Teaching robots to move and the AI clone economy",
-            "AI taught robots to think. Now they need to learn to move."
+            "The Download: The internet’s bot takeover and introducing AI @ Work",
+            "Bots have taken over the internet. The data confirms it",
+            "Modernizing enterprise infrastructure for AI"
           ],
           "warnings": []
         }
       ]
     },
     "papers": {
-      "itemCount": 6,
+      "itemCount": 4,
       "okSources": 1,
       "emptySources": 0,
       "errorSources": 0,
@@ -462,12 +459,12 @@
           "indexUrl": "https://www.qbitai.com/feed",
           "status": "ok",
           "candidateCount": 10,
-          "selectedCount": 6,
-          "skippedSeen": 0,
+          "selectedCount": 4,
+          "skippedSeen": 6,
           "sampleTitles": [
-            "国产AI用代码重建了整个卢浮宫，居然还是个Flash模型！",
-            "物理AI撞墙？群核用机器狗+3D高斯爆改数据流水线，硅谷巨头排队上车",
-            "国产超节点，“旗舰”来了！"
+            "成立仅两个月，斩获双项第一！逻辑起源登顶RoboDojo「珠峰」",
+            "从云端到终端，Soul、华为云、元汐联合打造AI硬件新方案",
+            "AI Coding新基准！清华、北大、同济、UNSW、厦大、自动化所联合发布首个参数化三维资产生成评测榜单"
           ],
           "warnings": []
         }
@@ -475,10 +472,10 @@
     }
   },
   "summary": {
-    "official": 2,
-    "departments": 15,
-    "jobs": 2,
-    "tech": 2,
-    "papers": 6
+    "official": 8,
+    "departments": 13,
+    "jobs": 1,
+    "tech": 5,
+    "papers": 4
   }
 }
