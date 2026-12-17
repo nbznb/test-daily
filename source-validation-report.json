@@ -1,10 +1,10 @@
 {
   "status": "ok",
   "mode": "generate",
-  "generatedAt": "2026-12-16T16:56:28.331Z",
+  "generatedAt": "2026-12-17T12:43:18.343Z",
   "categories": {
     "official": {
-      "itemCount": 8,
+      "itemCount": 1,
       "okSources": 1,
       "emptySources": 1,
       "errorSources": 0,
@@ -16,13 +16,11 @@
           "type": "scrape",
           "indexUrl": "https://news.ustc.edu.cn/",
           "status": "ok",
-          "candidateCount": 15,
-          "selectedCount": 8,
-          "skippedSeen": 5,
+          "candidateCount": 12,
+          "selectedCount": 1,
+          "skippedSeen": 10,
           "sampleTitles": [
-            "我国学者固态钍核光钟研究成果入选2026年国际物理学重大进展",
-            "中国科大提出多模态谱学驱动的分子三维结构解析方法",
-            "第二十四期“瀚海师生行”活动顺利举办"
+            "中国科大参与大模型训练基础设施研发，支撑 InfiX-V1 稳定高效训练与开源发布"
           ],
           "warnings": []
         },
@@ -41,9 +39,9 @@
       ]
     },
     "departments": {
-      "itemCount": 13,
-      "okSources": 8,
-      "emptySources": 16,
+      "itemCount": 5,
+      "okSources": 4,
+      "emptySources": 20,
       "errorSources": 3,
       "sourceCount": 27,
       "sources": [
@@ -54,11 +52,10 @@
           "indexUrl": "https://sgy.ustc.edu.cn/",
           "status": "ok",
           "candidateCount": 9,
-          "selectedCount": 2,
-          "skippedSeen": 4,
+          "selectedCount": 1,
+          "skippedSeen": 5,
           "sampleTitles": [
-            "少年班论坛聚焦科学智能——江俊教授从机器化学家视角谈挑战与机遇",
-            "关于2026-2027学年郭沫若奖学金初评结果的公示"
+            "少年班学院举办“校友面对面”第十二期活动"
           ],
           "warnings": []
         },
@@ -72,8 +69,8 @@
           "selectedCount": 2,
           "skippedSeen": 10,
           "sampleTitles": [
-            "12-23【汪偲涵】五教5104 从数学到决策科学：运筹管理中的数学建模与优化",
-            "12-16【王首达】五教5307 图上的几何与分析系列报告"
+            "12-18【Kwok-Kun Kwong】五教5505 几何分析系列报告",
+            "共话强基人才培养 共探数学产业应用——我院强基班师生赴中山大学开展交流学习"
           ],
           "warnings": []
         },
@@ -111,7 +108,7 @@
           "selectedCount": 1,
           "skippedSeen": 8,
           "sampleTitles": [
-            "实验流体研究生党支部开展\"痕迹意识与科研诚信\"主题党日活动"
+            "劳动筑亭韵 歌声颂祖国——2026级本科3班赴滨湖国家森林公园开展劳育活动"
           ],
           "warnings": []
         },
@@ -156,13 +153,11 @@
           "category": "departments",
           "type": "scrape",
           "indexUrl": "https://saids.ustc.edu.cn/",
-          "status": "ok",
+          "status": "empty",
           "candidateCount": 24,
-          "selectedCount": 1,
-          "skippedSeen": 0,
-          "sampleTitles": [
-            "人工智能与数据科学学院2026—2027学年郭沫若奖学金申请名单公示"
-          ],
+          "selectedCount": 0,
+          "skippedSeen": 1,
+          "sampleTitles": [],
           "warnings": []
         },
         {
@@ -170,14 +165,11 @@
           "category": "departments",
           "type": "scrape",
           "indexUrl": "https://cybersec.ustc.edu.cn/",
-          "status": "ok",
+          "status": "empty",
           "candidateCount": 24,
-          "selectedCount": 2,
-          "skippedSeen": 2,
-          "sampleTitles": [
-            "关于拟对陈克磊、陈涛等2名研究生进行退学处理的公告",
-            "2026年网络空间安全学院郭沫若奖学金推荐人选公示"
-          ],
+          "selectedCount": 0,
+          "skippedSeen": 4,
+          "sampleTitles": [],
           "warnings": []
         },
         {
@@ -233,14 +225,11 @@
           "category": "departments",
           "type": "scrape",
           "indexUrl": "https://biox.ustc.edu.cn/",
-          "status": "ok",
+          "status": "empty",
           "candidateCount": 15,
-          "selectedCount": 2,
-          "skippedSeen": 2,
-          "sampleTitles": [
-            "“细胞集群形成与调控机制”2026年度学术交流研讨会顺利召开",
-            "痕迹映初心 联建砺使命——生医部师生党支部联合开展《神探之痕迹》观影活动"
-          ],
+          "selectedCount": 0,
+          "skippedSeen": 4,
+          "sampleTitles": [],
           "warnings": []
         },
         {
@@ -248,14 +237,11 @@
           "category": "departments",
           "type": "scrape",
           "indexUrl": "https://jcyx.ustc.edu.cn/",
-          "status": "ok",
+          "status": "empty",
           "candidateCount": 24,
-          "selectedCount": 2,
-          "skippedSeen": 2,
-          "sampleTitles": [
-            "国家重点研发计划：“高端医学影像设备创新”重点专项2026年度公开项目申报指南",
-            "痕迹映初心 联建砺使命——生医部师生党支部联合开展《神探之痕迹》观影活动"
-          ],
+          "selectedCount": 0,
+          "skippedSeen": 4,
+          "sampleTitles": [],
           "warnings": []
         },
         {
@@ -354,7 +340,7 @@
           "selectedCount": 1,
           "skippedSeen": 9,
           "sampleTitles": [
-            "关于贾青老师课题组博士学位论文开题的公示"
+            "关于刘子奚老师课题组博士学位论文开题、中期考核的公示"
           ],
           "warnings": []
         },
@@ -398,9 +384,9 @@
       ]
     },
     "jobs": {
-      "itemCount": 1,
-      "okSources": 1,
-      "emptySources": 0,
+      "itemCount": 0,
+      "okSources": 0,
+      "emptySources": 1,
       "errorSources": 0,
       "sourceCount": 1,
       "sources": [
@@ -409,19 +395,17 @@
           "category": "jobs",
           "type": "scrape",
           "indexUrl": "https://www.job.ustc.edu.cn/",
-          "status": "ok",
+          "status": "empty",
           "candidateCount": 24,
-          "selectedCount": 1,
-          "skippedSeen": 6,
-          "sampleTitles": [
-            "广东省2027年度选调优秀大学毕业生公告"
-          ],
+          "selectedCount": 0,
+          "skippedSeen": 7,
+          "sampleTitles": [],
           "warnings": []
         }
       ]
     },
     "tech": {
-      "itemCount": 5,
+      "itemCount": 2,
       "okSources": 1,
       "emptySources": 0,
       "errorSources": 0,
@@ -434,19 +418,18 @@
           "indexUrl": "https://www.technologyreview.com/feed/",
           "status": "ok",
           "candidateCount": 10,
-          "selectedCount": 5,
-          "skippedSeen": 5,
+          "selectedCount": 2,
+          "skippedSeen": 8,
           "sampleTitles": [
-            "The Download: The internet’s bot takeover and introducing AI @ Work",
-            "Bots have taken over the internet. The data confirms it",
-            "Modernizing enterprise infrastructure for AI"
+            "Why is the world so worried about China’s control of rare earths?",
+            "These 10 charts show what changed in AI in 2026"
           ],
           "warnings": []
         }
       ]
     },
     "papers": {
-      "itemCount": 4,
+      "itemCount": 6,
       "okSources": 1,
       "emptySources": 0,
       "errorSources": 0,
@@ -459,12 +442,12 @@
           "indexUrl": "https://www.qbitai.com/feed",
           "status": "ok",
           "candidateCount": 10,
-          "selectedCount": 4,
-          "skippedSeen": 6,
+          "selectedCount": 6,
+          "skippedSeen": 0,
           "sampleTitles": [
-            "成立仅两个月，斩获双项第一！逻辑起源登顶RoboDojo「珠峰」",
-            "从云端到终端，Soul、华为云、元汐联合打造AI硬件新方案",
-            "AI Coding新基准！清华、北大、同济、UNSW、厦大、自动化所联合发布首个参数化三维资产生成评测榜单"
+            "李连杰，已经在用Seedance 2.6了！",
+            "花钱实测完谷歌Nano Banana 3拆图层：抱歉，这次还是国产更能打",
+            "百曜科技亮出AI虚拟细胞“登月”计划：打造生命科学版EDA"
           ],
           "warnings": []
         }
@@ -472,10 +455,10 @@
     }
   },
   "summary": {
-    "official": 8,
-    "departments": 13,
-    "jobs": 1,
-    "tech": 5,
-    "papers": 4
+    "official": 1,
+    "departments": 5,
+    "jobs": 0,
+    "tech": 2,
+    "papers": 6
   }
 }
