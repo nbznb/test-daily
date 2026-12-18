@@ -1,12 +1,12 @@
 {
   "status": "ok",
   "mode": "generate",
-  "generatedAt": "2026-12-17T12:43:18.343Z",
+  "generatedAt": "2026-12-18T12:21:04.706Z",
   "categories": {
     "official": {
-      "itemCount": 1,
-      "okSources": 1,
-      "emptySources": 1,
+      "itemCount": 3,
+      "okSources": 2,
+      "emptySources": 0,
       "errorSources": 0,
       "sourceCount": 2,
       "sources": [
@@ -17,10 +17,11 @@
           "indexUrl": "https://news.ustc.edu.cn/",
           "status": "ok",
           "candidateCount": 12,
-          "selectedCount": 1,
-          "skippedSeen": 10,
+          "selectedCount": 2,
+          "skippedSeen": 9,
           "sampleTitles": [
-            "中国科大参与大模型训练基础设施研发，支撑 InfiX-V1 稳定高效训练与开源发布"
+            "中国科大第一届统计建模与数据分析大赛正式启动",
+            "校党委召开全委会（扩大）会议 传达学习习近平总书记对高校思想政治工作作出的重要指示精神"
           ],
           "warnings": []
         },
@@ -29,17 +30,19 @@
           "category": "official",
           "type": "scrape",
           "indexUrl": "https://www.teach.ustc.edu.cn/category/notice/notice-teaching",
-          "status": "empty",
+          "status": "ok",
           "candidateCount": 14,
-          "selectedCount": 0,
+          "selectedCount": 1,
           "skippedSeen": 6,
-          "sampleTitles": [],
+          "sampleTitles": [
+            "关于2025春及2026春开题的“大学生创新训练计划”中期检查通知"
+          ],
           "warnings": []
         }
       ]
     },
     "departments": {
-      "itemCount": 5,
+      "itemCount": 7,
       "okSources": 4,
       "emptySources": 20,
       "errorSources": 3,
@@ -55,7 +58,7 @@
           "selectedCount": 1,
           "skippedSeen": 5,
           "sampleTitles": [
-            "少年班学院举办“校友面对面”第十二期活动"
+            "何友院士作客少年班论坛：人工智能发展前沿"
           ],
           "warnings": []
         },
@@ -69,8 +72,8 @@
           "selectedCount": 2,
           "skippedSeen": 10,
           "sampleTitles": [
-            "12-18【Kwok-Kun Kwong】五教5505 几何分析系列报告",
-            "共话强基人才培养 共探数学产业应用——我院强基班师生赴中山大学开展交流学习"
+            "12-24【杨晓奎】腾讯会议 几何分析系列报告",
+            "12-21【林辉球】腾讯会议 几何分析系列报告"
           ],
           "warnings": []
         },
@@ -79,11 +82,15 @@
           "category": "departments",
           "type": "scrape",
           "indexUrl": "https://physics.ustc.edu.cn/",
-          "status": "empty",
+          "status": "ok",
           "candidateCount": 17,
-          "selectedCount": 0,
-          "skippedSeen": 8,
-          "sampleTitles": [],
+          "selectedCount": 3,
+          "skippedSeen": 5,
+          "sampleTitles": [
+            "光学与光学工程系概况",
+            "微电子学与固体电子学",
+            "软凝聚态生物物理"
+          ],
           "warnings": []
         },
         {
@@ -103,13 +110,11 @@
           "category": "departments",
           "type": "scrape",
           "indexUrl": "https://ses.ustc.edu.cn/",
-          "status": "ok",
+          "status": "empty",
           "candidateCount": 10,
-          "selectedCount": 1,
-          "skippedSeen": 8,
-          "sampleTitles": [
-            "劳动筑亭韵 歌声颂祖国——2026级本科3班赴滨湖国家森林公园开展劳育活动"
-          ],
+          "selectedCount": 0,
+          "skippedSeen": 9,
+          "sampleTitles": [],
           "warnings": []
         },
         {
@@ -168,7 +173,7 @@
           "status": "empty",
           "candidateCount": 24,
           "selectedCount": 0,
-          "skippedSeen": 4,
+          "skippedSeen": 3,
           "sampleTitles": [],
           "warnings": []
         },
@@ -237,11 +242,13 @@
           "category": "departments",
           "type": "scrape",
           "indexUrl": "https://jcyx.ustc.edu.cn/",
-          "status": "empty",
+          "status": "ok",
           "candidateCount": 24,
-          "selectedCount": 0,
-          "skippedSeen": 4,
-          "sampleTitles": [],
+          "selectedCount": 1,
+          "skippedSeen": 3,
+          "sampleTitles": [
+            "国家重点研发计划：“中医药传承创新研究”重点专项2026年度项目申报指南征求意见"
+          ],
           "warnings": []
         },
         {
@@ -311,7 +318,7 @@
           "type": "scrape",
           "indexUrl": "https://marx.ustc.edu.cn/",
           "status": "empty",
-          "candidateCount": 23,
+          "candidateCount": 22,
           "selectedCount": 0,
           "skippedSeen": 3,
           "sampleTitles": [],
@@ -335,13 +342,11 @@
           "category": "departments",
           "type": "scrape",
           "indexUrl": "https://www.snst.ustc.edu.cn/",
-          "status": "ok",
+          "status": "empty",
           "candidateCount": 16,
-          "selectedCount": 1,
-          "skippedSeen": 9,
-          "sampleTitles": [
-            "关于刘子奚老师课题组博士学位论文开题、中期考核的公示"
-          ],
+          "selectedCount": 0,
+          "skippedSeen": 10,
+          "sampleTitles": [],
           "warnings": []
         },
         {
@@ -384,9 +389,9 @@
       ]
     },
     "jobs": {
-      "itemCount": 0,
-      "okSources": 0,
-      "emptySources": 1,
+      "itemCount": 2,
+      "okSources": 1,
+      "emptySources": 0,
       "errorSources": 0,
       "sourceCount": 1,
       "sources": [
@@ -395,17 +400,20 @@
           "category": "jobs",
           "type": "scrape",
           "indexUrl": "https://www.job.ustc.edu.cn/",
-          "status": "empty",
+          "status": "ok",
           "candidateCount": 24,
-          "selectedCount": 0,
-          "skippedSeen": 7,
-          "sampleTitles": [],
+          "selectedCount": 2,
+          "skippedSeen": 5,
+          "sampleTitles": [
+            "西藏自治区2027年度定向选调应届优秀大学毕业生公告",
+            "2027年湖北省定向选调生拟录用人选 公示公告（中国科学技术大学）"
+          ],
           "warnings": []
         }
       ]
     },
     "tech": {
-      "itemCount": 2,
+      "itemCount": 4,
       "okSources": 1,
       "emptySources": 0,
       "errorSources": 0,
@@ -418,11 +426,12 @@
           "indexUrl": "https://www.technologyreview.com/feed/",
           "status": "ok",
           "candidateCount": 10,
-          "selectedCount": 2,
-          "skippedSeen": 8,
+          "selectedCount": 4,
+          "skippedSeen": 6,
           "sampleTitles": [
-            "Why is the world so worried about China’s control of rare earths?",
-            "These 10 charts show what changed in AI in 2026"
+            "Why people aren’t always onboard with longevity research",
+            "The shocking methane math of the data center boom",
+            "Longevity seekers are usually the bad guys. One couple wants to flip the script."
           ],
           "warnings": []
         }
@@ -445,9 +454,9 @@
           "selectedCount": 6,
           "skippedSeen": 0,
           "sampleTitles": [
-            "李连杰，已经在用Seedance 2.6了！",
-            "花钱实测完谷歌Nano Banana 3拆图层：抱歉，这次还是国产更能打",
-            "百曜科技亮出AI虚拟细胞“登月”计划：打造生命科学版EDA"
+            "推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API",
+            "还在让AI当打字机？文明奇点照进现实，你的AI也可以自主研究量子物理",
+            "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片"
           ],
           "warnings": []
         }
@@ -455,10 +464,10 @@
     }
   },
   "summary": {
-    "official": 1,
-    "departments": 5,
-    "jobs": 0,
-    "tech": 2,
+    "official": 3,
+    "departments": 7,
+    "jobs": 2,
+    "tech": 4,
     "papers": 6
   }
 }
