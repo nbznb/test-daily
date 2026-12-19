@@ -1,28 +1,5 @@
 {
   "seenItems": {
-    "official:USTC News:https://news.ustc.edu.cn/info/1047/97155.htm": 1796394892096,
-    "official:USTC News:https://news.ustc.edu.cn/info/1048/97156.htm": 1796394892096,
-    "official:USTC News:https://news.ustc.edu.cn/info/1056/97161.htm": 1796394892096,
-    "official:USTC News:https://news.ustc.edu.cn/info/1056/97149.htm": 1796394892096,
-    "official:USTC News:https://news.ustc.edu.cn/info/1056/97169.htm": 1796394892096,
-    "official:USTC News:https://news.ustc.edu.cn/info/1056/97163.htm": 1796394892096,
-    "departments:数学科学学院:https://igp.ustc.edu.cn/2026/1204/c28838a761723/page.htm": 1796394911881,
-    "departments:数学科学学院:https://math.ustc.edu.cn/2026/1203/c18822a761601/page.htm": 1796394911881,
-    "departments:数学科学学院:https://math.ustc.edu.cn/2026/1202/c18649a761483/page.htm": 1796394911881,
-    "departments:工程科学学院:https://ses.ustc.edu.cn/2026/1130/c1688a761195/page.htm": 1796394922330,
-    "departments:工程科学学院:https://ses.ustc.edu.cn/2026/1204/c1654a761816/page.htm": 1796394922330,
-    "tech:MIT Technology Review:https://www.technologyreview.com/?p=1150892": 1796394988758,
-    "tech:MIT Technology Review:https://www.technologyreview.com/?p=1150713": 1796394988758,
-    "tech:MIT Technology Review:https://www.technologyreview.com/?p=1150807": 1796394988758,
-    "tech:MIT Technology Review:https://www.technologyreview.com/?p=1148873": 1796394988758,
-    "tech:MIT Technology Review:https://www.technologyreview.com/?p=1148908": 1796394988758,
-    "tech:MIT Technology Review:https://www.technologyreview.com/?p=1150629": 1796394988758,
-    "papers:QbitAI:https://www.qbitai.com/?p=515018": 1796394990735,
-    "papers:QbitAI:https://www.qbitai.com/?p=514978": 1796394990735,
-    "papers:QbitAI:https://www.qbitai.com/?p=514970": 1796394990735,
-    "papers:QbitAI:https://www.qbitai.com/?p=514935": 1796394990735,
-    "papers:QbitAI:https://www.qbitai.com/?p=514932": 1796394990735,
-    "papers:QbitAI:https://www.qbitai.com/?p=514926": 1796394990735,
     "departments:数学科学学院:https://math.ustc.edu.cn/2026/1203/c18822a761600/page.htm": 1796484368123,
     "departments:数学科学学院:https://math.ustc.edu.cn/2026/1201/c18650a761223/page.htm": 1796484368123,
     "departments:物理学院:https://physics.ustc.edu.cn/2026/1204/c3584a761791/page.htm": 1796484372306,
@@ -277,6 +254,13 @@
     "papers:QbitAI:https://www.qbitai.com/?p=517805": 1797596568773,
     "papers:QbitAI:https://www.qbitai.com/?p=517786": 1797596568773,
     "papers:QbitAI:https://www.qbitai.com/?p=517780": 1797596568773,
-    "papers:QbitAI:https://www.qbitai.com/?p=517765": 1797596568773
+    "papers:QbitAI:https://www.qbitai.com/?p=517765": 1797596568773,
+    "tech:MIT Technology Review:https://www.technologyreview.com/?p=1154095": 1797680840687,
+    "papers:QbitAI:https://www.qbitai.com/?p=517984": 1797680841978,
+    "papers:QbitAI:https://www.qbitai.com/?p=517972": 1797680841978,
+    "papers:QbitAI:https://www.qbitai.com/?p=517873": 1797680841978,
+    "papers:QbitAI:https://www.qbitai.com/?p=517876": 1797680841978,
+    "papers:QbitAI:https://www.qbitai.com/?p=517864": 1797680841978,
+    "papers:QbitAI:https://www.qbitai.com/?p=517852": 1797680841978
   }
 }

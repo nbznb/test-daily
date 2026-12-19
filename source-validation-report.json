@@ -1,12 +1,12 @@
 {
   "status": "ok",
   "mode": "generate",
-  "generatedAt": "2026-12-18T12:21:04.706Z",
+  "generatedAt": "2026-12-19T11:45:15.166Z",
   "categories": {
     "official": {
-      "itemCount": 3,
-      "okSources": 2,
-      "emptySources": 0,
+      "itemCount": 0,
+      "okSources": 0,
+      "emptySources": 2,
       "errorSources": 0,
       "sourceCount": 2,
       "sources": [
@@ -15,14 +15,11 @@
           "category": "official",
           "type": "scrape",
           "indexUrl": "https://news.ustc.edu.cn/",
-          "status": "ok",
+          "status": "empty",
           "candidateCount": 12,
-          "selectedCount": 2,
-          "skippedSeen": 9,
-          "sampleTitles": [
-            "中国科大第一届统计建模与数据分析大赛正式启动",
-            "校党委召开全委会（扩大）会议 传达学习习近平总书记对高校思想政治工作作出的重要指示精神"
-          ],
+          "selectedCount": 0,
+          "skippedSeen": 11,
+          "sampleTitles": [],
           "warnings": []
         },
         {
@@ -30,21 +27,19 @@
           "category": "official",
           "type": "scrape",
           "indexUrl": "https://www.teach.ustc.edu.cn/category/notice/notice-teaching",
-          "status": "ok",
+          "status": "empty",
           "candidateCount": 14,
-          "selectedCount": 1,
-          "skippedSeen": 6,
-          "sampleTitles": [
-            "关于2025春及2026春开题的“大学生创新训练计划”中期检查通知"
-          ],
+          "selectedCount": 0,
+          "skippedSeen": 7,
+          "sampleTitles": [],
           "warnings": []
         }
       ]
     },
     "departments": {
-      "itemCount": 7,
-      "okSources": 4,
-      "emptySources": 20,
+      "itemCount": 0,
+      "okSources": 0,
+      "emptySources": 24,
       "errorSources": 3,
       "sourceCount": 27,
       "sources": [
@@ -53,13 +48,11 @@
           "category": "departments",
           "type": "scrape",
           "indexUrl": "https://sgy.ustc.edu.cn/",
-          "status": "ok",
+          "status": "empty",
           "candidateCount": 9,
-          "selectedCount": 1,
-          "skippedSeen": 5,
-          "sampleTitles": [
-            "何友院士作客少年班论坛：人工智能发展前沿"
-          ],
+          "selectedCount": 0,
+          "skippedSeen": 6,
+          "sampleTitles": [],
           "warnings": []
         },
         {
@@ -67,14 +60,11 @@
           "category": "departments",
           "type": "scrape",
           "indexUrl": "https://math.ustc.edu.cn/",
-          "status": "ok",
+          "status": "empty",
           "candidateCount": 24,
-          "selectedCount": 2,
-          "skippedSeen": 10,
-          "sampleTitles": [
-            "12-24【杨晓奎】腾讯会议 几何分析系列报告",
-            "12-21【林辉球】腾讯会议 几何分析系列报告"
-          ],
+          "selectedCount": 0,
+          "skippedSeen": 12,
+          "sampleTitles": [],
           "warnings": []
         },
         {
@@ -82,15 +72,11 @@
           "category": "departments",
           "type": "scrape",
           "indexUrl": "https://physics.ustc.edu.cn/",
-          "status": "ok",
+          "status": "empty",
           "candidateCount": 17,
-          "selectedCount": 3,
-          "skippedSeen": 5,
-          "sampleTitles": [
-            "光学与光学工程系概况",
-            "微电子学与固体电子学",
-            "软凝聚态生物物理"
-          ],
+          "selectedCount": 0,
+          "skippedSeen": 8,
+          "sampleTitles": [],
           "warnings": []
         },
         {
@@ -242,13 +228,11 @@
           "category": "departments",
           "type": "scrape",
           "indexUrl": "https://jcyx.ustc.edu.cn/",
-          "status": "ok",
+          "status": "empty",
           "candidateCount": 24,
-          "selectedCount": 1,
-          "skippedSeen": 3,
-          "sampleTitles": [
-            "国家重点研发计划：“中医药传承创新研究”重点专项2026年度项目申报指南征求意见"
-          ],
+          "selectedCount": 0,
+          "skippedSeen": 4,
+          "sampleTitles": [],
           "warnings": []
         },
         {
@@ -389,9 +373,9 @@
       ]
     },
     "jobs": {
-      "itemCount": 2,
-      "okSources": 1,
-      "emptySources": 0,
+      "itemCount": 0,
+      "okSources": 0,
+      "emptySources": 1,
       "errorSources": 0,
       "sourceCount": 1,
       "sources": [
@@ -400,20 +384,17 @@
           "category": "jobs",
           "type": "scrape",
           "indexUrl": "https://www.job.ustc.edu.cn/",
-          "status": "ok",
+          "status": "empty",
           "candidateCount": 24,
-          "selectedCount": 2,
-          "skippedSeen": 5,
-          "sampleTitles": [
-            "西藏自治区2027年度定向选调应届优秀大学毕业生公告",
-            "2027年湖北省定向选调生拟录用人选 公示公告（中国科学技术大学）"
-          ],
+          "selectedCount": 0,
+          "skippedSeen": 7,
+          "sampleTitles": [],
           "warnings": []
         }
       ]
     },
     "tech": {
-      "itemCount": 4,
+      "itemCount": 1,
       "okSources": 1,
       "emptySources": 0,
       "errorSources": 0,
@@ -426,12 +407,10 @@
           "indexUrl": "https://www.technologyreview.com/feed/",
           "status": "ok",
           "candidateCount": 10,
-          "selectedCount": 4,
-          "skippedSeen": 6,
+          "selectedCount": 1,
+          "skippedSeen": 9,
           "sampleTitles": [
-            "Why people aren’t always onboard with longevity research",
-            "The shocking methane math of the data center boom",
-            "Longevity seekers are usually the bad guys. One couple wants to flip the script."
+            "The Download: Changing Hollywood’s longevity narrative"
           ],
           "warnings": []
         }
@@ -454,9 +433,9 @@
           "selectedCount": 6,
           "skippedSeen": 0,
           "sampleTitles": [
-            "推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API",
-            "还在让AI当打字机？文明奇点照进现实，你的AI也可以自主研究量子物理",
-            "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片"
+            "创造奇迹！腾势Z量产电车纽北圈速第一",
+            "刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创",
+            "两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞"
           ],
           "warnings": []
         }
@@ -464,10 +443,10 @@
     }
   },
   "summary": {
-    "official": 3,
-    "departments": 7,
-    "jobs": 2,
-    "tech": 4,
+    "official": 0,
+    "departments": 0,
+    "jobs": 0,
+    "tech": 1,
     "papers": 6
   }
 }
