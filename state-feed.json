@@ -1,17 +1,5 @@
 {
   "seenItems": {
-    "departments:数学科学学院:https://math.ustc.edu.cn/2026/1203/c18822a761600/page.htm": 1796484368123,
-    "departments:数学科学学院:https://math.ustc.edu.cn/2026/1201/c18650a761223/page.htm": 1796484368123,
-    "departments:物理学院:https://physics.ustc.edu.cn/2026/1204/c3584a761791/page.htm": 1796484372306,
-    "departments:物理学院:http://physics.ustc.edu.cn/2026/1205/c43364a761843/page.htm": 1796484372306,
-    "departments:工程科学学院:https://ses.ustc.edu.cn/2026/1204/c1654a761785/page.htm": 1796484376262,
-    "departments:微电子学院:https://sme.ustc.edu.cn/2026/1202/c31026a761506/page.htm": 1796484394081,
-    "papers:QbitAI:https://www.qbitai.com/?p=515552": 1796484440020,
-    "papers:QbitAI:https://www.qbitai.com/?p=515539": 1796484440021,
-    "papers:QbitAI:https://www.qbitai.com/?p=515519": 1796484440021,
-    "papers:QbitAI:https://www.qbitai.com/?p=515507": 1796484440021,
-    "papers:QbitAI:https://www.qbitai.com/?p=515458": 1796484440021,
-    "papers:QbitAI:https://www.qbitai.com/?p=515422": 1796484440021,
     "official:USTC News:https://news.ustc.edu.cn/info/1049/96974.htm": 1796570893979,
     "official:USTC Academic Affairs:https://www.teach.ustc.edu.cn/notice/notice-teaching/20700.html": 1796570900702,
     "departments:物理学院:https://physics.ustc.edu.cn/2026/0414/c12975a726612/page.htm": 1796570912343,
@@ -261,6 +249,15 @@
     "papers:QbitAI:https://www.qbitai.com/?p=517873": 1797680841978,
     "papers:QbitAI:https://www.qbitai.com/?p=517876": 1797680841978,
     "papers:QbitAI:https://www.qbitai.com/?p=517864": 1797680841978,
-    "papers:QbitAI:https://www.qbitai.com/?p=517852": 1797680841978
+    "papers:QbitAI:https://www.qbitai.com/?p=517852": 1797680841978,
+    "official:USTC News:https://news.ustc.edu.cn/info/1047/97322.htm": 1797767558863,
+    "official:USTC News:https://news.ustc.edu.cn/info/1048/97321.htm": 1797767558863,
+    "departments:工程科学学院:https://ses.ustc.edu.cn/2026/1130/c1688a761195/page.htm": 1797767584792,
+    "papers:QbitAI:https://www.qbitai.com/?p=518011": 1797767688734,
+    "papers:QbitAI:https://www.qbitai.com/?p=518009": 1797767688734,
+    "papers:QbitAI:https://www.qbitai.com/?p=517999": 1797767688734,
+    "papers:QbitAI:https://www.qbitai.com/?p=517993": 1797767688734,
+    "papers:QbitAI:https://www.qbitai.com/?p=517995": 1797767688734,
+    "papers:QbitAI:https://www.qbitai.com/?p=517989": 1797767688734
   }
 }

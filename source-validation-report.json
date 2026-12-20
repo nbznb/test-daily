@@ -1,12 +1,12 @@
 {
   "status": "ok",
   "mode": "generate",
-  "generatedAt": "2026-12-19T11:45:15.166Z",
+  "generatedAt": "2026-12-20T11:52:35.883Z",
   "categories": {
     "official": {
-      "itemCount": 0,
-      "okSources": 0,
-      "emptySources": 2,
+      "itemCount": 2,
+      "okSources": 1,
+      "emptySources": 1,
       "errorSources": 0,
       "sourceCount": 2,
       "sources": [
@@ -15,11 +15,14 @@
           "category": "official",
           "type": "scrape",
           "indexUrl": "https://news.ustc.edu.cn/",
-          "status": "empty",
+          "status": "ok",
           "candidateCount": 12,
-          "selectedCount": 0,
-          "skippedSeen": 11,
-          "sampleTitles": [],
+          "selectedCount": 2,
+          "skippedSeen": 9,
+          "sampleTitles": [
+            "物理学院举办“飞跃重洋”系列活动",
+            "中国科大马啸教授团队在石质文物保护用抗裂C-(A)-S-H基胶凝材料研究方面取得新进展"
+          ],
           "warnings": []
         },
         {
@@ -37,9 +40,9 @@
       ]
     },
     "departments": {
-      "itemCount": 0,
-      "okSources": 0,
-      "emptySources": 24,
+      "itemCount": 1,
+      "okSources": 1,
+      "emptySources": 23,
       "errorSources": 3,
       "sourceCount": 27,
       "sources": [
@@ -96,11 +99,13 @@
           "category": "departments",
           "type": "scrape",
           "indexUrl": "https://ses.ustc.edu.cn/",
-          "status": "empty",
-          "candidateCount": 10,
-          "selectedCount": 0,
-          "skippedSeen": 9,
-          "sampleTitles": [],
+          "status": "ok",
+          "candidateCount": 9,
+          "selectedCount": 1,
+          "skippedSeen": 8,
+          "sampleTitles": [
+            "工程与材料科学实验中心党支部开展“寻觉醒年代根脉，承两弹一星精神”主题党日活动"
+          ],
           "warnings": []
         },
         {
@@ -394,9 +399,9 @@
       ]
     },
     "tech": {
-      "itemCount": 1,
-      "okSources": 1,
-      "emptySources": 0,
+      "itemCount": 0,
+      "okSources": 0,
+      "emptySources": 1,
       "errorSources": 0,
       "sourceCount": 1,
       "sources": [
@@ -405,13 +410,11 @@
           "category": "tech",
           "type": "rss",
           "indexUrl": "https://www.technologyreview.com/feed/",
-          "status": "ok",
+          "status": "empty",
           "candidateCount": 10,
-          "selectedCount": 1,
-          "skippedSeen": 9,
-          "sampleTitles": [
-            "The Download: Changing Hollywood’s longevity narrative"
-          ],
+          "selectedCount": 0,
+          "skippedSeen": 10,
+          "sampleTitles": [],
           "warnings": []
         }
       ]
@@ -433,9 +436,9 @@
           "selectedCount": 6,
           "skippedSeen": 0,
           "sampleTitles": [
-            "创造奇迹！腾势Z量产电车纽北圈速第一",
-            "刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创",
-            "两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞"
+            "清华数学系退学转码做3A，他带着1个亿逐梦游戏圈",
+            "绷，GPT-6.3 Astra学会汽修了，听声就能修。。。",
+            "A社CEO也嘉豪：本可血洗AI圈但我忍住了，少赚数十亿美元"
           ],
           "warnings": []
         }
@@ -443,10 +446,10 @@
     }
   },
   "summary": {
-    "official": 0,
-    "departments": 0,
+    "official": 2,
+    "departments": 1,
     "jobs": 0,
-    "tech": 1,
+    "tech": 0,
     "papers": 6
   }
 }
