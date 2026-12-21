@@ -1,18 +1,5 @@
 {
   "seenItems": {
-    "official:USTC News:https://news.ustc.edu.cn/info/1049/96974.htm": 1796570893979,
-    "official:USTC Academic Affairs:https://www.teach.ustc.edu.cn/notice/notice-teaching/20700.html": 1796570900702,
-    "departments:物理学院:https://physics.ustc.edu.cn/2026/0414/c12975a726612/page.htm": 1796570912343,
-    "departments:信息科学技术学院:https://sist.ustc.edu.cn/2026/1120/c5142a760399/page.htm": 1796570923980,
-    "departments:生命科学与医学部:https://biomed.ustc.edu.cn/2026/1203/c34088a761594/page.htm": 1796570948310,
-    "departments:生命科学学院:https://biox.ustc.edu.cn/2026/1120/c24245a760402/page.htm": 1796570951536,
-    "departments:基础医学院:https://jcyx.ustc.edu.cn/2026/1120/c24382a760401/page.htm": 1796570954875,
-    "jobs:USTC Job Center:https://www.job.ustc.edu.cn/SelectedTrainee/info.aspx?itemid=11411": 1796570998988,
-    "jobs:USTC Job Center:https://www.job.ustc.edu.cn/SelectedTrainee/info.aspx?itemid=11412": 1796570998988,
-    "papers:QbitAI:https://www.qbitai.com/?p=515599": 1796571000565,
-    "papers:QbitAI:https://www.qbitai.com/?p=515585": 1796571000565,
-    "papers:QbitAI:https://www.qbitai.com/?p=515393": 1796571000565,
-    "papers:QbitAI:https://www.qbitai.com/?p=515122": 1796571000565,
     "official:USTC News:https://news.ustc.edu.cn/info/1047/97191.htm": 1796669722737,
     "official:USTC News:https://news.ustc.edu.cn/info/1048/97181.htm": 1796669722737,
     "official:USTC News:https://news.ustc.edu.cn/info/1056/97185.htm": 1796669722737,
@@ -258,6 +245,20 @@
     "papers:QbitAI:https://www.qbitai.com/?p=517999": 1797767688734,
     "papers:QbitAI:https://www.qbitai.com/?p=517993": 1797767688734,
     "papers:QbitAI:https://www.qbitai.com/?p=517995": 1797767688734,
-    "papers:QbitAI:https://www.qbitai.com/?p=517989": 1797767688734
+    "papers:QbitAI:https://www.qbitai.com/?p=517989": 1797767688734,
+    "official:USTC News:https://news.ustc.edu.cn/info/1056/97327.htm": 1797864302238,
+    "official:USTC News:https://news.ustc.edu.cn/info/1056/97325.htm": 1797864302238,
+    "official:USTC News:https://news.ustc.edu.cn/info/1056/97326.htm": 1797864302238,
+    "official:USTC News:https://news.ustc.edu.cn/info/1056/97324.htm": 1797864302238,
+    "official:USTC News:https://news.ustc.edu.cn/info/1056/97331.htm": 1797864302238,
+    "official:USTC Academic Affairs:https://www.teach.ustc.edu.cn/notice/notice-teaching/20772.html": 1797864308929,
+    "official:USTC Academic Affairs:https://www.teach.ustc.edu.cn/notice/notice-teaching/20769.html": 1797864308929,
+    "departments:数学科学学院:https://math.ustc.edu.cn/2026/1221/c18649a763149/page.htm": 1797864315126,
+    "departments:物理学院:http://physics.ustc.edu.cn/2026/1205/c43364a761843/page.htm": 1797864319419,
+    "departments:微电子学院:https://sme.ustc.edu.cn/2026/1209/c31026a762149/page.htm": 1797864352543,
+    "departments:未来技术学院:https://set.ustc.edu.cn/2026/1221/c35466a763140/page.htm": 1797864406983,
+    "departments:未来技术学院:https://set.ustc.edu.cn/2026/1221/c35479a763166/page.htm": 1797864406983,
+    "tech:MIT Technology Review:https://www.technologyreview.com/?p=1154297": 1797864420221,
+    "tech:MIT Technology Review:https://www.technologyreview.com/?p=1154259": 1797864420221
   }
 }

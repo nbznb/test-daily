@@ -1,12 +1,12 @@
 {
   "status": "ok",
   "mode": "generate",
-  "generatedAt": "2026-12-20T11:52:35.883Z",
+  "generatedAt": "2026-12-21T14:44:58.716Z",
   "categories": {
     "official": {
-      "itemCount": 2,
-      "okSources": 1,
-      "emptySources": 1,
+      "itemCount": 7,
+      "okSources": 2,
+      "emptySources": 0,
       "errorSources": 0,
       "sourceCount": 2,
       "sources": [
@@ -16,12 +16,13 @@
           "type": "scrape",
           "indexUrl": "https://news.ustc.edu.cn/",
           "status": "ok",
-          "candidateCount": 12,
-          "selectedCount": 2,
-          "skippedSeen": 9,
+          "candidateCount": 16,
+          "selectedCount": 5,
+          "skippedSeen": 10,
           "sampleTitles": [
-            "物理学院举办“飞跃重洋”系列活动",
-            "中国科大马啸教授团队在石质文物保护用抗裂C-(A)-S-H基胶凝材料研究方面取得新进展"
+            "【央广网】中国科学院临床研究医院在合肥落成启用",
+            "【科学网】中国科学院临床研究医院正式落成启用",
+            "【人民网】中国科学院临床研究医院在合肥正式落成启用"
           ],
           "warnings": []
         },
@@ -30,19 +31,22 @@
           "category": "official",
           "type": "scrape",
           "indexUrl": "https://www.teach.ustc.edu.cn/category/notice/notice-teaching",
-          "status": "empty",
-          "candidateCount": 14,
-          "selectedCount": 0,
+          "status": "ok",
+          "candidateCount": 15,
+          "selectedCount": 2,
           "skippedSeen": 7,
-          "sampleTitles": [],
+          "sampleTitles": [
+            "关于2027年春季本科生辅修学士学位及微专业报名工作的通知",
+            "关于2026级本科生“科学与社会”研讨课之万宝年院士报告会的通知"
+          ],
           "warnings": []
         }
       ]
     },
     "departments": {
-      "itemCount": 1,
-      "okSources": 1,
-      "emptySources": 23,
+      "itemCount": 5,
+      "okSources": 4,
+      "emptySources": 20,
       "errorSources": 3,
       "sourceCount": 27,
       "sources": [
@@ -63,11 +67,13 @@
           "category": "departments",
           "type": "scrape",
           "indexUrl": "https://math.ustc.edu.cn/",
-          "status": "empty",
+          "status": "ok",
           "candidateCount": 24,
-          "selectedCount": 0,
-          "skippedSeen": 12,
-          "sampleTitles": [],
+          "selectedCount": 1,
+          "skippedSeen": 11,
+          "sampleTitles": [
+            "2026年度华罗庚数学科技英才班颁奖典礼举行"
+          ],
           "warnings": []
         },
         {
@@ -75,11 +81,13 @@
           "category": "departments",
           "type": "scrape",
           "indexUrl": "https://physics.ustc.edu.cn/",
-          "status": "empty",
+          "status": "ok",
           "candidateCount": 17,
-          "selectedCount": 0,
-          "skippedSeen": 8,
-          "sampleTitles": [],
+          "selectedCount": 1,
+          "skippedSeen": 7,
+          "sampleTitles": [
+            "物理学院教学工作指导委员会"
+          ],
           "warnings": []
         },
         {
@@ -99,13 +107,11 @@
           "category": "departments",
           "type": "scrape",
           "indexUrl": "https://ses.ustc.edu.cn/",
-          "status": "ok",
-          "candidateCount": 9,
-          "selectedCount": 1,
+          "status": "empty",
+          "candidateCount": 8,
+          "selectedCount": 0,
           "skippedSeen": 8,
-          "sampleTitles": [
-            "工程与材料科学实验中心党支部开展“寻觉醒年代根脉，承两弹一星精神”主题党日活动"
-          ],
+          "sampleTitles": [],
           "warnings": []
         },
         {
@@ -173,11 +179,13 @@
           "category": "departments",
           "type": "scrape",
           "indexUrl": "https://sme.ustc.edu.cn/",
-          "status": "empty",
+          "status": "ok",
           "candidateCount": 11,
-          "selectedCount": 0,
-          "skippedSeen": 4,
-          "sampleTitles": [],
+          "selectedCount": 1,
+          "skippedSeen": 3,
+          "sampleTitles": [
+            "凝“芯”助力，瀚海同游——集成电路学院学生会举办“瀚海同游”主题活动"
+          ],
           "warnings": []
         },
         {
@@ -343,11 +351,14 @@
           "category": "departments",
           "type": "scrape",
           "indexUrl": "https://set.ustc.edu.cn/",
-          "status": "empty",
+          "status": "ok",
           "candidateCount": 11,
-          "selectedCount": 0,
+          "selectedCount": 2,
           "skippedSeen": 0,
-          "sampleTitles": [],
+          "sampleTitles": [
+            "未来技术学院本科生参观合肥国家实验室活动顺利举办",
+            "关于2027年元旦放假的通知"
+          ],
           "warnings": []
         },
         {
@@ -399,9 +410,9 @@
       ]
     },
     "tech": {
-      "itemCount": 0,
-      "okSources": 0,
-      "emptySources": 1,
+      "itemCount": 2,
+      "okSources": 1,
+      "emptySources": 0,
       "errorSources": 0,
       "sourceCount": 1,
       "sources": [
@@ -410,20 +421,23 @@
           "category": "tech",
           "type": "rss",
           "indexUrl": "https://www.technologyreview.com/feed/",
-          "status": "empty",
+          "status": "ok",
           "candidateCount": 10,
-          "selectedCount": 0,
-          "skippedSeen": 10,
-          "sampleTitles": [],
+          "selectedCount": 2,
+          "skippedSeen": 8,
+          "sampleTitles": [
+            "The Download: AI’s hidden methane problem and our hunt for young innovators",
+            "The six worst technologies of 2026"
+          ],
           "warnings": []
         }
       ]
     },
     "papers": {
-      "itemCount": 6,
-      "okSources": 1,
+      "itemCount": 0,
+      "okSources": 0,
       "emptySources": 0,
-      "errorSources": 0,
+      "errorSources": 1,
       "sourceCount": 1,
       "sources": [
         {
@@ -431,25 +445,22 @@
           "category": "papers",
           "type": "rss",
           "indexUrl": "https://www.qbitai.com/feed",
-          "status": "ok",
-          "candidateCount": 10,
-          "selectedCount": 6,
+          "status": "error",
+          "candidateCount": 0,
+          "selectedCount": 0,
           "skippedSeen": 0,
-          "sampleTitles": [
-            "清华数学系退学转码做3A，他带着1个亿逐梦游戏圈",
-            "绷，GPT-6.3 Astra学会汽修了，听声就能修。。。",
-            "A社CEO也嘉豪：本可血洗AI圈但我忍住了，少赚数十亿美元"
-          ],
-          "warnings": []
+          "sampleTitles": [],
+          "warnings": [],
+          "error": "fetch failed"
         }
       ]
     }
   },
   "summary": {
-    "official": 2,
-    "departments": 1,
+    "official": 7,
+    "departments": 5,
     "jobs": 0,
-    "tech": 0,
-    "papers": 6
+    "tech": 2,
+    "papers": 0
   }
 }
