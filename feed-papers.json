@@ -1,53 +1,53 @@
 {
-  "generatedAt": "2026-12-22T13:47:40.688Z",
+  "generatedAt": "2026-12-23T13:30:01.026Z",
   "papers": [
     {
       "source": "papers",
       "sourceName": "QbitAI",
-      "title": "模型决定硬件的时代开始了：一套WALL-B，自变量造出三种机器人",
-      "url": "https://www.qbitai.com/2026/12/518834.html",
-      "publishedAt": "2026-12-22T11:40:54.000Z",
-      "summary": "WALL-B具身通用模型撑起复杂任务"
+      "title": "物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代",
+      "url": "https://www.qbitai.com/2026/12/519067.html",
+      "publishedAt": "2026-12-23T10:32:35.000Z",
+      "summary": "TensorAxiom 探索物理 AI 全新的 Scaling 方向，在 12 个领域的 30 项仿真任务中达到工业级精度"
     },
     {
       "source": "papers",
       "sourceName": "QbitAI",
-      "title": "腾势Z9S预售，迪迪虾也要上车了",
-      "url": "https://www.qbitai.com/2026/12/518830.html",
-      "publishedAt": "2026-12-22T09:50:34.000Z",
-      "summary": "纯电续航1100km"
+      "title": "WAIC香港大会聚焦AI下一程，科研、算力与产业落地成焦点",
+      "url": "https://www.qbitai.com/2026/12/519046.html",
+      "publishedAt": "2026-12-23T06:35:16.000Z",
+      "summary": "覆盖基因组、转录组、蛋白质组学等20余种细分方向。"
     },
     {
       "source": "papers",
       "sourceName": "QbitAI",
-      "title": "灵巧操作“GPT时刻”将至！东阳光未来实验室推出标准化“超清教材”",
-      "url": "https://www.qbitai.com/2026/12/518786.html",
-      "publishedAt": "2026-12-22T06:31:15.000Z",
-      "summary": "不用数据手套！8台相机裸手捕出千万帧400Hz灵巧操作数据"
+      "title": "李开复被问到「大睡理论」：有些公司睡一觉确实没了",
+      "url": "https://www.qbitai.com/2026/12/519021.html",
+      "publishedAt": "2026-12-23T05:52:33.000Z",
+      "summary": "李开复2027最新AI认知分享。"
     },
     {
       "source": "papers",
       "sourceName": "QbitAI",
-      "title": "5系报价跌破23万？！宝马降价降出热搜了",
-      "url": "https://www.qbitai.com/2026/12/518770.html",
-      "publishedAt": "2026-12-22T06:18:37.000Z",
-      "summary": "宝马紧急回应"
+      "title": "英伟达物理仿真引擎底层，塞进了一位中国「冠军」",
+      "url": "https://www.qbitai.com/2026/12/518985.html",
+      "publishedAt": "2026-12-23T05:39:19.000Z",
+      "summary": ""
     },
     {
       "source": "papers",
       "sourceName": "QbitAI",
-      "title": "获中国信通院权威认可！无问芯穹通过Token服务安全可信专项评测",
-      "url": "https://www.qbitai.com/2026/12/518764.html",
-      "publishedAt": "2026-12-22T05:49:31.000Z",
-      "summary": "Token 用得起，也用得放心"
+      "title": "AGI生命科学决战打响！国产125B模型多项评测超越GPT-6.2 Astra",
+      "url": "https://www.qbitai.com/2026/12/518952.html",
+      "publishedAt": "2026-12-23T05:21:23.000Z",
+      "summary": "覆盖基因组、转录组、蛋白质组学等20余种细分方向。"
     },
     {
       "source": "papers",
       "sourceName": "QbitAI",
-      "title": "国产AI翻出互联网30年的旧账，新一轮「漏洞风暴」要来了？！",
-      "url": "https://www.qbitai.com/2026/12/518752.html",
-      "publishedAt": "2026-12-22T05:18:11.000Z",
-      "summary": "本来只是查个小漏洞，结果一路追到了1996年"
+      "title": "西湖大学用阿里AI研发帕金森新药 获FDA人体试验许可",
+      "url": "https://www.qbitai.com/2026/12/518946.html",
+      "publishedAt": "2026-12-23T04:53:46.000Z",
+      "summary": "虚拟细胞研发的新药正式进入人体试验阶段。"
     }
   ],
   "stats": {
