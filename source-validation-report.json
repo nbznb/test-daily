@@ -1,12 +1,12 @@
 {
   "status": "ok",
   "mode": "generate",
-  "generatedAt": "2026-12-23T13:27:54.390Z",
+  "generatedAt": "2026-12-24T13:34:58.697Z",
   "categories": {
     "official": {
-      "itemCount": 6,
-      "okSources": 1,
-      "emptySources": 1,
+      "itemCount": 0,
+      "okSources": 0,
+      "emptySources": 2,
       "errorSources": 0,
       "sourceCount": 2,
       "sources": [
@@ -15,15 +15,11 @@
           "category": "official",
           "type": "scrape",
           "indexUrl": "https://news.ustc.edu.cn/",
-          "status": "ok",
+          "status": "empty",
           "candidateCount": 13,
-          "selectedCount": 6,
-          "skippedSeen": 6,
-          "sampleTitles": [
-            "中国科大开源鸿蒙技术俱乐部成立",
-            "首期安徽省高校新时代立德树人工程主题论坛在我校举办",
-            "中国科大开源鸿蒙技术俱乐部成立"
-          ],
+          "selectedCount": 0,
+          "skippedSeen": 12,
+          "sampleTitles": [],
           "warnings": []
         },
         {
@@ -41,10 +37,10 @@
       ]
     },
     "departments": {
-      "itemCount": 9,
-      "okSources": 5,
-      "emptySources": 18,
-      "errorSources": 4,
+      "itemCount": 5,
+      "okSources": 3,
+      "emptySources": 21,
+      "errorSources": 3,
       "sourceCount": 27,
       "sources": [
         {
@@ -66,11 +62,10 @@
           "indexUrl": "https://math.ustc.edu.cn/",
           "status": "ok",
           "candidateCount": 24,
-          "selectedCount": 2,
-          "skippedSeen": 10,
+          "selectedCount": 1,
+          "skippedSeen": 11,
           "sampleTitles": [
-            "12-28【沈 钰】五教5203 代数方向系列报告",
-            "12-25【Bernhard Keller】二教2306 华罗庚讨论班系列报告 （不录像）"
+            "冬至福至，美好如期而至 | 数学科学学院举办冬至包饺子活动"
           ],
           "warnings": []
         },
@@ -108,7 +103,7 @@
           "selectedCount": 1,
           "skippedSeen": 6,
           "sampleTitles": [
-            "精密测控技术研究生党支部开展“走进国仪量子”主题党日活动"
+            "学全会精神 聚青年合力——热科学和能源工程系2025级硕士班团支部开展主题团日活动"
           ],
           "warnings": []
         },
@@ -153,13 +148,12 @@
           "category": "departments",
           "type": "scrape",
           "indexUrl": "https://saids.ustc.edu.cn/",
-          "status": "error",
-          "candidateCount": 0,
+          "status": "empty",
+          "candidateCount": 24,
           "selectedCount": 0,
-          "skippedSeen": 0,
+          "skippedSeen": 1,
           "sampleTitles": [],
-          "warnings": [],
-          "error": "fetch failed"
+          "warnings": []
         },
         {
           "name": "网络空间安全学院",
@@ -202,13 +196,11 @@
           "category": "departments",
           "type": "scrape",
           "indexUrl": "https://ess.ustc.edu.cn/",
-          "status": "ok",
+          "status": "empty",
           "candidateCount": 21,
-          "selectedCount": 1,
-          "skippedSeen": 6,
-          "sampleTitles": [
-            "地空学院2025-2026学年比亚迪奖教金推荐人选公示"
-          ],
+          "selectedCount": 0,
+          "skippedSeen": 7,
+          "sampleTitles": [],
           "warnings": []
         },
         {
@@ -240,14 +232,11 @@
           "category": "departments",
           "type": "scrape",
           "indexUrl": "https://jcyx.ustc.edu.cn/",
-          "status": "ok",
+          "status": "empty",
           "candidateCount": 24,
-          "selectedCount": 2,
-          "skippedSeen": 3,
-          "sampleTitles": [
-            "国家重点研发计划：“创新药品与医疗器械监管科学”重点专项2026年度项目申报指南",
-            "国家重点研发计划：“新型纳米药物递送系统产业化关键技术“重点专项公开竞争和定向择优项目申报指南征求意见"
-          ],
+          "selectedCount": 0,
+          "skippedSeen": 5,
+          "sampleTitles": [],
           "warnings": []
         },
         {
@@ -317,7 +306,7 @@
           "type": "scrape",
           "indexUrl": "https://marx.ustc.edu.cn/",
           "status": "empty",
-          "candidateCount": 22,
+          "candidateCount": 21,
           "selectedCount": 0,
           "skippedSeen": 3,
           "sampleTitles": [],
@@ -342,13 +331,13 @@
           "type": "scrape",
           "indexUrl": "https://www.snst.ustc.edu.cn/",
           "status": "ok",
-          "candidateCount": 17,
+          "candidateCount": 16,
           "selectedCount": 3,
-          "skippedSeen": 6,
+          "skippedSeen": 7,
           "sampleTitles": [
-            "甜蜜烘焙，暖心同行 ——核科学技术学院2023级本科2班开展心理健康月蛋糕DIY活动",
-            "关于祝曹祥老师课题组博士学位论文开题、中期考核题的公示",
-            "关于彭蕾老师课题组博士学位论文中期考核题的公示"
+            "关于祝曹祥老师课题组博士学位论文中期考核题的公示",
+            "关于胡国军老师课题组博士学位论文中期考核题的公示",
+            "王生研究员在“王淦昌大讲堂” 作报告"
           ],
           "warnings": []
         },
@@ -392,9 +381,9 @@
       ]
     },
     "jobs": {
-      "itemCount": 1,
-      "okSources": 1,
-      "emptySources": 0,
+      "itemCount": 0,
+      "okSources": 0,
+      "emptySources": 1,
       "errorSources": 0,
       "sourceCount": 1,
       "sources": [
@@ -403,19 +392,17 @@
           "category": "jobs",
           "type": "scrape",
           "indexUrl": "https://www.job.ustc.edu.cn/",
-          "status": "ok",
+          "status": "empty",
           "candidateCount": 24,
-          "selectedCount": 1,
-          "skippedSeen": 6,
-          "sampleTitles": [
-            "辽宁省2027年度选调 应届优秀大学毕业生公告"
-          ],
+          "selectedCount": 0,
+          "skippedSeen": 7,
+          "sampleTitles": [],
           "warnings": []
         }
       ]
     },
     "tech": {
-      "itemCount": 1,
+      "itemCount": 5,
       "okSources": 1,
       "emptySources": 0,
       "errorSources": 0,
@@ -428,10 +415,12 @@
           "indexUrl": "https://www.technologyreview.com/feed/",
           "status": "ok",
           "candidateCount": 10,
-          "selectedCount": 1,
-          "skippedSeen": 9,
+          "selectedCount": 5,
+          "skippedSeen": 5,
           "sampleTitles": [
-            "This astrophysicist’s techniques could reveal the very first stars"
+            "AI is giving people an extreme case of future shock",
+            "The problem with crop-based jet fuel",
+            "See the data behind our investigation of deaths at the border"
           ],
           "warnings": []
         }
@@ -454,9 +443,9 @@
           "selectedCount": 6,
           "skippedSeen": 0,
           "sampleTitles": [
-            "物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代",
-            "WAIC香港大会聚焦AI下一程，科研、算力与产业落地成焦点",
-            "李开复被问到「大睡理论」：有些公司睡一觉确实没了"
+            "芯、光、屏首次同步升级！海信E8T系列发布，“十年最强影游旗舰”登场",
+            "全球第一！国产AI打破新药结构预测天花板，首选成功率达82%",
+            "AI4S卷起主观能动性！北大系团队推出科研Personal Agent Fili，一路从论文追踪干到实验台"
           ],
           "warnings": []
         }
@@ -464,10 +453,10 @@
     }
   },
   "summary": {
-    "official": 6,
-    "departments": 9,
-    "jobs": 1,
-    "tech": 1,
+    "official": 0,
+    "departments": 5,
+    "jobs": 0,
+    "tech": 5,
     "papers": 6
   }
 }
