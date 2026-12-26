@@ -1,10 +1,10 @@
 {
   "status": "ok",
   "mode": "generate",
-  "generatedAt": "2026-12-25T13:26:09.931Z",
+  "generatedAt": "2026-12-26T12:44:14.352Z",
   "categories": {
     "official": {
-      "itemCount": 4,
+      "itemCount": 1,
       "okSources": 1,
       "emptySources": 1,
       "errorSources": 0,
@@ -15,15 +15,11 @@
           "category": "official",
           "type": "scrape",
           "indexUrl": "https://news.ustc.edu.cn/",
-          "status": "ok",
+          "status": "empty",
           "candidateCount": 14,
-          "selectedCount": 4,
-          "skippedSeen": 9,
-          "sampleTitles": [
-            "我校学生作品获评全国大学生“两弹一星”精神志愿宣讲精品节目",
-            "中国科大固态钍核光钟研究成果获国际学术界高度评价",
-            "我校举办“编织温暖 树绘校园”代际共建活动"
-          ],
+          "selectedCount": 0,
+          "skippedSeen": 13,
+          "sampleTitles": [],
           "warnings": []
         },
         {
@@ -31,20 +27,22 @@
           "category": "official",
           "type": "scrape",
           "indexUrl": "https://www.teach.ustc.edu.cn/category/notice/notice-teaching",
-          "status": "empty",
+          "status": "ok",
           "candidateCount": 15,
-          "selectedCount": 0,
-          "skippedSeen": 8,
-          "sampleTitles": [],
+          "selectedCount": 1,
+          "skippedSeen": 6,
+          "sampleTitles": [
+            "关于2025秋和2026春开题的大学生研究计划结题答辩与学生选择成绩工作的通知"
+          ],
           "warnings": []
         }
       ]
     },
     "departments": {
-      "itemCount": 14,
-      "okSources": 10,
-      "emptySources": 14,
-      "errorSources": 3,
+      "itemCount": 5,
+      "okSources": 3,
+      "emptySources": 12,
+      "errorSources": 12,
       "sourceCount": 27,
       "sources": [
         {
@@ -67,9 +65,9 @@
           "status": "ok",
           "candidateCount": 24,
           "selectedCount": 1,
-          "skippedSeen": 11,
+          "skippedSeen": 10,
           "sampleTitles": [
-            "2027年国际学生冬令营数学科学学院师生交流座谈会顺利举行"
+            "12-29【周 涛】五教5106 Stability and instability of Lamb-Chaplygin dipole"
           ],
           "warnings": []
         },
@@ -102,14 +100,13 @@
           "category": "departments",
           "type": "scrape",
           "indexUrl": "https://ses.ustc.edu.cn/",
-          "status": "ok",
-          "candidateCount": 7,
-          "selectedCount": 1,
-          "skippedSeen": 6,
-          "sampleTitles": [
-            "冬至包饺子 师生共团圆 | 2026级本科5班、6班联合开展主题团日活动"
-          ],
-          "warnings": []
+          "status": "error",
+          "candidateCount": 0,
+          "selectedCount": 0,
+          "skippedSeen": 0,
+          "sampleTitles": [],
+          "warnings": [],
+          "error": "fetch failed"
         },
         {
           "name": "信息与智能学部",
@@ -128,13 +125,11 @@
           "category": "departments",
           "type": "scrape",
           "indexUrl": "https://sist.ustc.edu.cn/",
-          "status": "ok",
+          "status": "empty",
           "candidateCount": 4,
-          "selectedCount": 1,
-          "skippedSeen": 1,
-          "sampleTitles": [
-            "2026年中国科大信息科学营报名通知"
-          ],
+          "selectedCount": 0,
+          "skippedSeen": 2,
+          "sampleTitles": [],
           "warnings": []
         },
         {
@@ -142,12 +137,13 @@
           "category": "departments",
           "type": "scrape",
           "indexUrl": "https://cs.ustc.edu.cn/",
-          "status": "empty",
-          "candidateCount": 24,
+          "status": "error",
+          "candidateCount": 0,
           "selectedCount": 0,
           "skippedSeen": 0,
           "sampleTitles": [],
-          "warnings": []
+          "warnings": [],
+          "error": "fetch failed"
         },
         {
           "name": "人工智能与数据科学学院",
@@ -166,12 +162,13 @@
           "category": "departments",
           "type": "scrape",
           "indexUrl": "https://cybersec.ustc.edu.cn/",
-          "status": "empty",
-          "candidateCount": 24,
+          "status": "error",
+          "candidateCount": 0,
           "selectedCount": 0,
-          "skippedSeen": 3,
+          "skippedSeen": 0,
           "sampleTitles": [],
-          "warnings": []
+          "warnings": [],
+          "error": "fetch failed"
         },
         {
           "name": "微电子学院",
@@ -180,12 +177,10 @@
           "indexUrl": "https://sme.ustc.edu.cn/",
           "status": "ok",
           "candidateCount": 11,
-          "selectedCount": 3,
-          "skippedSeen": 0,
+          "selectedCount": 1,
+          "skippedSeen": 3,
           "sampleTitles": [
-            "温暖冬至，情满“芯”间——集成电路学院2025级本科班举办冬至包饺子活动",
-            "我院研制出万伏级氮化镓单片集成双向功率开关",
-            "铸魂育“芯”强根基 平安健康伴成长——集成电路学院2026级本科1班召开团员大会暨安全教育、心理健康主题班会"
+            "凝“芯”铸魂，率先垂范——集成电路学院2026级本科2班召开团员大会"
           ],
           "warnings": []
         },
@@ -208,10 +203,12 @@
           "indexUrl": "https://ess.ustc.edu.cn/",
           "status": "ok",
           "candidateCount": 21,
-          "selectedCount": 1,
-          "skippedSeen": 7,
+          "selectedCount": 3,
+          "skippedSeen": 5,
           "sampleTitles": [
-            "李锐教授团队揭示全球植被状态与火灾活动的差异化关联"
+            "大气科学前沿论坛 第八十九期",
+            "大气科学前沿论坛 第九十一期",
+            "大气科学前沿论坛 第九十期"
           ],
           "warnings": []
         },
@@ -220,41 +217,37 @@
           "category": "departments",
           "type": "scrape",
           "indexUrl": "https://biomed.ustc.edu.cn/",
-          "status": "ok",
-          "candidateCount": 23,
-          "selectedCount": 1,
-          "skippedSeen": 1,
-          "sampleTitles": [
-            "Blood | 中国科大生医部朱小玉/魏海明课题组在急性髓系白血病复发机制与干预研究方面取得重要进展"
-          ],
-          "warnings": []
+          "status": "error",
+          "candidateCount": 0,
+          "selectedCount": 0,
+          "skippedSeen": 0,
+          "sampleTitles": [],
+          "warnings": [],
+          "error": "fetch failed"
         },
         {
           "name": "生命科学学院",
           "category": "departments",
           "type": "scrape",
           "indexUrl": "https://biox.ustc.edu.cn/",
-          "status": "ok",
-          "candidateCount": 15,
-          "selectedCount": 1,
-          "skippedSeen": 2,
-          "sampleTitles": [
-            "中国科大代表队在2026年国际基因工程机器大赛中荣获银牌"
-          ],
-          "warnings": []
+          "status": "error",
+          "candidateCount": 0,
+          "selectedCount": 0,
+          "skippedSeen": 0,
+          "sampleTitles": [],
+          "warnings": [],
+          "error": "fetch failed"
         },
         {
           "name": "基础医学院",
           "category": "departments",
           "type": "scrape",
           "indexUrl": "https://jcyx.ustc.edu.cn/",
-          "status": "ok",
+          "status": "empty",
           "candidateCount": 24,
-          "selectedCount": 1,
-          "skippedSeen": 4,
-          "sampleTitles": [
-            "国家科技重大专项：癌症、心脑血管、呼吸和代谢性疾病防治研究专项2027年度中医领域补充立项项目申报指南"
-          ],
+          "selectedCount": 0,
+          "skippedSeen": 5,
+          "sampleTitles": [],
           "warnings": []
         },
         {
@@ -274,28 +267,26 @@
           "category": "departments",
           "type": "scrape",
           "indexUrl": "https://bme.ustc.edu.cn/",
-          "status": "ok",
-          "candidateCount": 16,
-          "selectedCount": 3,
-          "skippedSeen": 2,
-          "sampleTitles": [
-            "2026.12.02 马汉彬教授 基于半导体阵列的数字微流控芯片及实验室智能",
-            "2026.12.11 范新建教授 微纳机器人研究",
-            "2026.12.4 肖国华博士 医疗科技的下一程：主动健康、平台创新与全球定义"
-          ],
-          "warnings": []
+          "status": "error",
+          "candidateCount": 0,
+          "selectedCount": 0,
+          "skippedSeen": 0,
+          "sampleTitles": [],
+          "warnings": [],
+          "error": "fetch failed"
         },
         {
           "name": "管理学院",
           "category": "departments",
           "type": "scrape",
           "indexUrl": "https://som.ustc.edu.cn/",
-          "status": "empty",
-          "candidateCount": 24,
+          "status": "error",
+          "candidateCount": 0,
           "selectedCount": 0,
           "skippedSeen": 0,
           "sampleTitles": [],
-          "warnings": []
+          "warnings": [],
+          "error": "fetch failed"
         },
         {
           "name": "公共事务学院",
@@ -352,13 +343,11 @@
           "category": "departments",
           "type": "scrape",
           "indexUrl": "https://www.snst.ustc.edu.cn/",
-          "status": "ok",
+          "status": "empty",
           "candidateCount": 16,
-          "selectedCount": 1,
-          "skippedSeen": 9,
-          "sampleTitles": [
-            "关于兰涛老师课题组博士学位论文中期考核题的公示"
-          ],
+          "selectedCount": 0,
+          "skippedSeen": 10,
+          "sampleTitles": [],
           "warnings": []
         },
         {
@@ -366,24 +355,26 @@
           "category": "departments",
           "type": "scrape",
           "indexUrl": "https://set.ustc.edu.cn/",
-          "status": "empty",
-          "candidateCount": 11,
+          "status": "error",
+          "candidateCount": 0,
           "selectedCount": 0,
-          "skippedSeen": 2,
+          "skippedSeen": 0,
           "sampleTitles": [],
-          "warnings": []
+          "warnings": [],
+          "error": "fetch failed"
         },
         {
           "name": "国家卓越工程师学院",
           "category": "departments",
           "type": "scrape",
           "indexUrl": "https://see.ustc.edu.cn/",
-          "status": "empty",
-          "candidateCount": 6,
+          "status": "error",
+          "candidateCount": 0,
           "selectedCount": 0,
           "skippedSeen": 0,
           "sampleTitles": [],
-          "warnings": []
+          "warnings": [],
+          "error": "fetch failed"
         },
         {
           "name": "科技商学院",
@@ -417,14 +408,16 @@
           "selectedCount": 0,
           "skippedSeen": 7,
           "sampleTitles": [],
-          "warnings": []
+          "warnings": [
+            "https://www.job.ustc.edu.cn/Recruitments/info.aspx?itemid=11391: fetch failed"
+          ]
         }
       ]
     },
     "tech": {
-      "itemCount": 1,
-      "okSources": 1,
-      "emptySources": 0,
+      "itemCount": 0,
+      "okSources": 0,
+      "emptySources": 1,
       "errorSources": 0,
       "sourceCount": 1,
       "sources": [
@@ -433,13 +426,11 @@
           "category": "tech",
           "type": "rss",
           "indexUrl": "https://www.technologyreview.com/feed/",
-          "status": "ok",
+          "status": "empty",
           "candidateCount": 10,
-          "selectedCount": 1,
-          "skippedSeen": 9,
-          "sampleTitles": [
-            "Tiny trackers are unlocking the lives of insects"
-          ],
+          "selectedCount": 0,
+          "skippedSeen": 10,
+          "sampleTitles": [],
           "warnings": []
         }
       ]
@@ -461,9 +452,9 @@
           "selectedCount": 6,
           "skippedSeen": 0,
           "sampleTitles": [
-            "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
-            "卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究",
-            "谁也没想到，最懂中国企业安全的数字员工，竟被中国联通搞出来了"
+            "蚂蚁百灵发布 Ling-3.3-flash：参数规模不变，智能水平登顶开源 Flash 模型榜",
+            "OpenAI要办学校了，年薪270万招六边形校长",
+            "下一代Agent想要打开世界的大门？得需要这把钥匙！"
           ],
           "warnings": []
         }
@@ -471,10 +462,10 @@
     }
   },
   "summary": {
-    "official": 4,
-    "departments": 14,
+    "official": 1,
+    "departments": 5,
     "jobs": 0,
-    "tech": 1,
+    "tech": 0,
     "papers": 6
   }
 }
