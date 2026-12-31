@@ -1,10 +1,10 @@
 {
   "status": "ok",
   "mode": "generate",
-  "generatedAt": "2026-12-30T13:56:15.931Z",
+  "generatedAt": "2026-12-31T14:11:14.582Z",
   "categories": {
     "official": {
-      "itemCount": 4,
+      "itemCount": 5,
       "okSources": 2,
       "emptySources": 0,
       "errorSources": 0,
@@ -16,13 +16,13 @@
           "type": "scrape",
           "indexUrl": "https://news.ustc.edu.cn/",
           "status": "ok",
-          "candidateCount": 17,
+          "candidateCount": 16,
           "selectedCount": 3,
-          "skippedSeen": 14,
+          "skippedSeen": 13,
           "sampleTitles": [
-            "【合肥日报】中国科大为“人造太阳”线圈设计做减法",
-            "【安徽网】合肥名特优农产品走进中国科大“青春市集”邂逅地道合肥味道",
-            "【安徽日报】发现未来产业大会在合肥举办"
+            "【央视新闻客户端】视频丨中国科大为全校师生每人每天提供1亿词元 给他们带来了什么",
+            "中国科大发现类星体高速外流在星系尺度上“剧烈刹车”现象",
+            "第八届工程科学学院研究生学术年会顺利召开"
           ],
           "warnings": []
         },
@@ -33,19 +33,20 @@
           "indexUrl": "https://www.teach.ustc.edu.cn/category/notice/notice-teaching",
           "status": "ok",
           "candidateCount": 15,
-          "selectedCount": 1,
-          "skippedSeen": 6,
+          "selectedCount": 2,
+          "skippedSeen": 5,
           "sampleTitles": [
-            "关于2027年春季学期本科生课表发布与选课工作推迟的通知"
+            "关于举办第七届全国高校教师教学创新大赛校赛的通知",
+            "关于2026年秋季学期本科生课程期末评教的通知"
           ],
           "warnings": []
         }
       ]
     },
     "departments": {
-      "itemCount": 11,
-      "okSources": 6,
-      "emptySources": 18,
+      "itemCount": 15,
+      "okSources": 9,
+      "emptySources": 15,
       "errorSources": 3,
       "sourceCount": 27,
       "sources": [
@@ -59,7 +60,7 @@
           "selectedCount": 1,
           "skippedSeen": 7,
           "sampleTitles": [
-            "中国科学技术大学 2027年“少年班及创新试点班”招生简章"
+            "首届物理智能开放黑客松圆满举办"
           ],
           "warnings": []
         },
@@ -68,11 +69,15 @@
           "category": "departments",
           "type": "scrape",
           "indexUrl": "https://math.ustc.edu.cn/",
-          "status": "empty",
+          "status": "ok",
           "candidateCount": 24,
-          "selectedCount": 0,
-          "skippedSeen": 11,
-          "sampleTitles": [],
+          "selectedCount": 3,
+          "skippedSeen": 8,
+          "sampleTitles": [
+            "数学科学学院举办“晚餐π对 飞跃重洋”活动——汪偲涵校友分享运筹管理研究与海外深造经验",
+            "12-23【Bernhard KELLER】五教5106 中法班讨论班系列报告098",
+            "12-16【李文博】五教5307 图上的几何与分析系列报告"
+          ],
           "warnings": []
         },
         {
@@ -82,12 +87,10 @@
           "indexUrl": "https://physics.ustc.edu.cn/",
           "status": "ok",
           "candidateCount": 18,
-          "selectedCount": 3,
-          "skippedSeen": 5,
+          "selectedCount": 1,
+          "skippedSeen": 7,
           "sampleTitles": [
-            "物理学院2026年研究生比亚迪奖学金初评结果公示",
-            "物理实验教学中心概况",
-            "工程与应用物理系概况"
+            "物理学院2027年元旦值班表"
           ],
           "warnings": []
         },
@@ -97,7 +100,7 @@
           "type": "scrape",
           "indexUrl": "https://scms.ustc.edu.cn/",
           "status": "empty",
-          "candidateCount": 18,
+          "candidateCount": 16,
           "selectedCount": 0,
           "skippedSeen": 0,
           "sampleTitles": [],
@@ -109,12 +112,13 @@
           "type": "scrape",
           "indexUrl": "https://ses.ustc.edu.cn/",
           "status": "ok",
-          "candidateCount": 7,
-          "selectedCount": 2,
+          "candidateCount": 8,
+          "selectedCount": 3,
           "skippedSeen": 5,
           "sampleTitles": [
-            "饺香暖冬至 温情满校园——精密机械与精密仪器系2024级本科1班开展包饺子活动",
-            "同包团圆饺 共筑支部情——热能工程研究生党支部开展冬至主题党日活动"
+            "食堂里的冬至：一桌饺子，一桌同窗——2026级钱学森力学科技英才班开展冬至包饺子活动",
+            "晒出履职“答卷”，接受同学“阅卷”——2026级钱学森力学科技英才班开展班委述职班会",
+            "工程与材料科学实验中心开展警示教育"
           ],
           "warnings": []
         },
@@ -171,11 +175,13 @@
           "category": "departments",
           "type": "scrape",
           "indexUrl": "https://cybersec.ustc.edu.cn/",
-          "status": "empty",
+          "status": "ok",
           "candidateCount": 24,
-          "selectedCount": 0,
-          "skippedSeen": 2,
-          "sampleTitles": [],
+          "selectedCount": 1,
+          "skippedSeen": 1,
+          "sampleTitles": [
+            "中国科大团队荣获ACM CoNEXT 2026唯一最佳论文奖"
+          ],
           "warnings": []
         },
         {
@@ -207,11 +213,13 @@
           "category": "departments",
           "type": "scrape",
           "indexUrl": "https://ess.ustc.edu.cn/",
-          "status": "empty",
-          "candidateCount": 21,
-          "selectedCount": 0,
-          "skippedSeen": 7,
-          "sampleTitles": [],
+          "status": "ok",
+          "candidateCount": 20,
+          "selectedCount": 1,
+          "skippedSeen": 6,
+          "sampleTitles": [
+            "地球和空间科学学院2027年元旦值班表"
+          ],
           "warnings": []
         },
         {
@@ -219,11 +227,14 @@
           "category": "departments",
           "type": "scrape",
           "indexUrl": "https://biomed.ustc.edu.cn/",
-          "status": "empty",
+          "status": "ok",
           "candidateCount": 23,
-          "selectedCount": 0,
-          "skippedSeen": 3,
-          "sampleTitles": [],
+          "selectedCount": 2,
+          "skippedSeen": 2,
+          "sampleTitles": [
+            "《美国医学会杂志》（JAMA）发表中国科大附一院血管内神经保护最新成果",
+            "痕迹映初心 联建砺使命——生医部师生党支部联合开展《神探之痕迹》观影活动"
+          ],
           "warnings": []
         },
         {
@@ -231,13 +242,11 @@
           "category": "departments",
           "type": "scrape",
           "indexUrl": "https://biox.ustc.edu.cn/",
-          "status": "ok",
+          "status": "empty",
           "candidateCount": 15,
-          "selectedCount": 1,
-          "skippedSeen": 3,
-          "sampleTitles": [
-            "关于召开“2027年度国家自然科学基金申报工作部署会”的通知"
-          ],
+          "selectedCount": 0,
+          "skippedSeen": 4,
+          "sampleTitles": [],
           "warnings": []
         },
         {
@@ -245,13 +254,11 @@
           "category": "departments",
           "type": "scrape",
           "indexUrl": "https://jcyx.ustc.edu.cn/",
-          "status": "ok",
+          "status": "empty",
           "candidateCount": 24,
-          "selectedCount": 1,
-          "skippedSeen": 4,
-          "sampleTitles": [
-            "关于召开“2027年度国家自然科学基金申报工作部署会”的通知"
-          ],
+          "selectedCount": 0,
+          "skippedSeen": 5,
+          "sampleTitles": [],
           "warnings": []
         },
         {
@@ -320,11 +327,14 @@
           "category": "departments",
           "type": "scrape",
           "indexUrl": "https://marx.ustc.edu.cn/",
-          "status": "empty",
-          "candidateCount": 21,
-          "selectedCount": 0,
-          "skippedSeen": 3,
-          "sampleTitles": [],
+          "status": "ok",
+          "candidateCount": 23,
+          "selectedCount": 2,
+          "skippedSeen": 1,
+          "sampleTitles": [
+            "马克思主义学院举办研究生学习科研与就业指导交流会",
+            "探源革命史脉，赓续长征精神——王稼祥故居纪念馆实践研学联合主题团日活动"
+          ],
           "warnings": []
         },
         {
@@ -347,12 +357,10 @@
           "indexUrl": "https://www.snst.ustc.edu.cn/",
           "status": "ok",
           "candidateCount": 17,
-          "selectedCount": 3,
-          "skippedSeen": 6,
+          "selectedCount": 1,
+          "skippedSeen": 9,
           "sampleTitles": [
-            "关于蔡辉山老师课题组博士学位论文中期考核的公示",
-            "关于蔡辉山老师课题组博士学位论文中期考核的公示",
-            "关于邹野老师课题组博士学位论文开题的公示"
+            "第十一届墨子论坛核科学技术及光子科学分论坛顺利举办"
           ],
           "warnings": []
         },
@@ -396,7 +404,7 @@
       ]
     },
     "jobs": {
-      "itemCount": 1,
+      "itemCount": 2,
       "okSources": 1,
       "emptySources": 0,
       "errorSources": 0,
@@ -409,17 +417,18 @@
           "indexUrl": "https://www.job.ustc.edu.cn/",
           "status": "ok",
           "candidateCount": 24,
-          "selectedCount": 1,
-          "skippedSeen": 6,
+          "selectedCount": 2,
+          "skippedSeen": 5,
           "sampleTitles": [
-            "2027 年度陕西省面向中国科学技术大学招录选调生公告"
+            "山西省2027年面向中国科学技术大学选调优秀高校毕业生公告",
+            "青岛市2027年“青选计划”公告"
           ],
           "warnings": []
         }
       ]
     },
     "tech": {
-      "itemCount": 3,
+      "itemCount": 1,
       "okSources": 1,
       "emptySources": 0,
       "errorSources": 0,
@@ -432,19 +441,17 @@
           "indexUrl": "https://www.technologyreview.com/feed/",
           "status": "ok",
           "candidateCount": 10,
-          "selectedCount": 3,
-          "skippedSeen": 7,
+          "selectedCount": 1,
+          "skippedSeen": 9,
           "sampleTitles": [
-            "Job titles of the future: Neural implant trainer",
-            "Here are the climate highs and lows of 2026",
-            "Roundtables: Unveiling the 10 Breakthrough Technologies of 2027"
+            "How Copenhagen charts a path forward for clean shipping"
           ],
           "warnings": []
         }
       ]
     },
     "papers": {
-      "itemCount": 6,
+      "itemCount": 3,
       "okSources": 1,
       "emptySources": 0,
       "errorSources": 0,
@@ -457,12 +464,12 @@
           "indexUrl": "https://www.qbitai.com/feed",
           "status": "ok",
           "candidateCount": 10,
-          "selectedCount": 6,
-          "skippedSeen": 0,
+          "selectedCount": 3,
+          "skippedSeen": 7,
           "sampleTitles": [
-            "国产GPU高光时刻：这片晶圆，纯国产的！",
-            "元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂",
-            "高德发布具身仿真平台ABot-Sim 0，打通具身仿真训练全链路，真机补拣货成功率超90%"
+            "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了",
+            "威云创达Day 0支持Sand.ai新一代模型MAGI-2本地部署，加速AI视频创作技术落地",
+            "这款空间相机抢先打入硅谷供应链，数据荒有解了！"
           ],
           "warnings": []
         }
@@ -470,10 +477,10 @@
     }
   },
   "summary": {
-    "official": 4,
-    "departments": 11,
-    "jobs": 1,
-    "tech": 3,
-    "papers": 6
+    "official": 5,
+    "departments": 15,
+    "jobs": 2,
+    "tech": 1,
+    "papers": 3
   }
 }
