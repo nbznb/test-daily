@@ -1,35 +1,13 @@
 {
-  "generatedAt": "2026-12-31T14:13:49.241Z",
-  "papers": [
-    {
-      "source": "papers",
-      "sourceName": "QbitAI",
-      "title": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了",
-      "url": "https://www.qbitai.com/2026/12/520277.html",
-      "publishedAt": "2026-12-31T03:41:23.000Z",
-      "summary": ""
-    },
-    {
-      "source": "papers",
-      "sourceName": "QbitAI",
-      "title": "威云创达Day 0支持Sand.ai新一代模型MAGI-2本地部署，加速AI视频创作技术落地",
-      "url": "https://www.qbitai.com/2026/12/520260.html",
-      "publishedAt": "2026-12-31T03:16:53.000Z",
-      "summary": "让前沿模型真正服务于生产"
-    },
-    {
-      "source": "papers",
-      "sourceName": "QbitAI",
-      "title": "这款空间相机抢先打入硅谷供应链，数据荒有解了！",
-      "url": "https://www.qbitai.com/2026/12/520243.html",
-      "publishedAt": "2026-12-30T13:32:06.000Z",
-      "summary": "鸡蛋大小，5毫米精度，30米测距不衰减"
-    }
-  ],
+  "generatedAt": "2027-01-01T14:48:03.877Z",
+  "papers": [],
   "stats": {
-    "paperItems": 3
+    "paperItems": 0
   },
   "meta": {
     "sourceCount": 1
-  }
+  },
+  "errors": [
+    "papers: QbitAI: fetch failed"
+  ]
 }
