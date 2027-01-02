@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "mode": "generate",
-  "generatedAt": "2027-01-01T14:45:58.113Z",
+  "generatedAt": "2027-01-02T13:21:09.030Z",
   "categories": {
     "official": {
       "itemCount": 1,
@@ -15,13 +15,11 @@
           "category": "official",
           "type": "scrape",
           "indexUrl": "https://news.ustc.edu.cn/",
-          "status": "ok",
+          "status": "empty",
           "candidateCount": 17,
-          "selectedCount": 1,
-          "skippedSeen": 16,
-          "sampleTitles": [
-            "《学习与研究》| 舒歌群：发挥高水平研究型大学引领作用 勇担基础研究主力军使命"
-          ],
+          "selectedCount": 0,
+          "skippedSeen": 17,
+          "sampleTitles": [],
           "warnings": []
         },
         {
@@ -29,19 +27,21 @@
           "category": "official",
           "type": "scrape",
           "indexUrl": "https://www.teach.ustc.edu.cn/category/notice/notice-teaching",
-          "status": "empty",
+          "status": "ok",
           "candidateCount": 15,
-          "selectedCount": 0,
-          "skippedSeen": 7,
-          "sampleTitles": [],
+          "selectedCount": 1,
+          "skippedSeen": 6,
+          "sampleTitles": [
+            "关于2025春及2026春开题的“大学生创新训练计划”中期检查通知"
+          ],
           "warnings": []
         }
       ]
     },
     "departments": {
-      "itemCount": 9,
-      "okSources": 6,
-      "emptySources": 18,
+      "itemCount": 5,
+      "okSources": 2,
+      "emptySources": 22,
       "errorSources": 3,
       "sourceCount": 27,
       "sources": [
@@ -50,13 +50,11 @@
           "category": "departments",
           "type": "scrape",
           "indexUrl": "https://sgy.ustc.edu.cn/",
-          "status": "ok",
+          "status": "empty",
           "candidateCount": 9,
-          "selectedCount": 1,
+          "selectedCount": 0,
           "skippedSeen": 6,
-          "sampleTitles": [
-            "少年班学院举办“校友面对面”第十二期活动"
-          ],
+          "sampleTitles": [],
           "warnings": []
         },
         {
@@ -66,12 +64,11 @@
           "indexUrl": "https://math.ustc.edu.cn/",
           "status": "ok",
           "candidateCount": 24,
-          "selectedCount": 3,
-          "skippedSeen": 8,
+          "selectedCount": 2,
+          "skippedSeen": 9,
           "sampleTitles": [
-            "12-18【Kwok-Kun Kwong】五教5505 几何分析系列报告",
-            "12-23【汪偲涵】五教5104 从数学到决策科学：运筹管理中的数学建模与优化",
-            "12-16【王首达】五教5307 图上的几何与分析系列报告"
+            "12-24【杨晓奎】腾讯会议 几何分析系列报告",
+            "12-21【林辉球】腾讯会议 几何分析系列报告"
           ],
           "warnings": []
         },
@@ -80,11 +77,15 @@
           "category": "departments",
           "type": "scrape",
           "indexUrl": "https://physics.ustc.edu.cn/",
-          "status": "empty",
+          "status": "ok",
           "candidateCount": 18,
-          "selectedCount": 0,
-          "skippedSeen": 8,
-          "sampleTitles": [],
+          "selectedCount": 3,
+          "skippedSeen": 4,
+          "sampleTitles": [
+            "中国科学技术大学物理学院2027年博士研究生招生实施办法",
+            "光学与光学工程系概况",
+            "微电子学与固体电子学"
+          ],
           "warnings": []
         },
         {
@@ -164,13 +165,11 @@
           "category": "departments",
           "type": "scrape",
           "indexUrl": "https://cybersec.ustc.edu.cn/",
-          "status": "ok",
+          "status": "empty",
           "candidateCount": 24,
-          "selectedCount": 1,
-          "skippedSeen": 1,
-          "sampleTitles": [
-            "关于拟对陈克磊、陈涛等2名研究生进行退学处理的公告"
-          ],
+          "selectedCount": 0,
+          "skippedSeen": 2,
+          "sampleTitles": [],
           "warnings": []
         },
         {
@@ -178,13 +177,11 @@
           "category": "departments",
           "type": "scrape",
           "indexUrl": "https://sme.ustc.edu.cn/",
-          "status": "ok",
+          "status": "empty",
           "candidateCount": 11,
-          "selectedCount": 1,
-          "skippedSeen": 3,
-          "sampleTitles": [
-            "复盘笃行启“芯”程——2026-2027学年秋季学期集成电路学院学生会述职评议会顺利召开"
-          ],
+          "selectedCount": 0,
+          "skippedSeen": 4,
+          "sampleTitles": [],
           "warnings": []
         },
         {
@@ -228,14 +225,11 @@
           "category": "departments",
           "type": "scrape",
           "indexUrl": "https://biox.ustc.edu.cn/",
-          "status": "ok",
+          "status": "empty",
           "candidateCount": 15,
-          "selectedCount": 2,
-          "skippedSeen": 2,
-          "sampleTitles": [
-            "“细胞集群形成与调控机制”2026年度学术交流研讨会顺利召开",
-            "痕迹映初心 联建砺使命——生医部师生党支部联合开展《神探之痕迹》观影活动"
-          ],
+          "selectedCount": 0,
+          "skippedSeen": 4,
+          "sampleTitles": [],
           "warnings": []
         },
         {
@@ -243,13 +237,11 @@
           "category": "departments",
           "type": "scrape",
           "indexUrl": "https://jcyx.ustc.edu.cn/",
-          "status": "ok",
+          "status": "empty",
           "candidateCount": 24,
-          "selectedCount": 1,
-          "skippedSeen": 4,
-          "sampleTitles": [
-            "国家重点研发计划：“高端医学影像设备创新”重点专项2026年度公开项目申报指南"
-          ],
+          "selectedCount": 0,
+          "skippedSeen": 5,
+          "sampleTitles": [],
           "warnings": []
         },
         {
@@ -390,9 +382,9 @@
       ]
     },
     "jobs": {
-      "itemCount": 0,
-      "okSources": 0,
-      "emptySources": 1,
+      "itemCount": 1,
+      "okSources": 1,
+      "emptySources": 0,
       "errorSources": 0,
       "sourceCount": 1,
       "sources": [
@@ -401,19 +393,21 @@
           "category": "jobs",
           "type": "scrape",
           "indexUrl": "https://www.job.ustc.edu.cn/",
-          "status": "empty",
+          "status": "ok",
           "candidateCount": 24,
-          "selectedCount": 0,
-          "skippedSeen": 7,
-          "sampleTitles": [],
+          "selectedCount": 1,
+          "skippedSeen": 6,
+          "sampleTitles": [
+            "2027年湖北省定向选调生拟录用人选 公示公告（中国科学技术大学）"
+          ],
           "warnings": []
         }
       ]
     },
     "tech": {
-      "itemCount": 1,
-      "okSources": 1,
-      "emptySources": 0,
+      "itemCount": 0,
+      "okSources": 0,
+      "emptySources": 1,
       "errorSources": 0,
       "sourceCount": 1,
       "sources": [
@@ -422,13 +416,11 @@
           "category": "tech",
           "type": "rss",
           "indexUrl": "https://www.technologyreview.com/feed/",
-          "status": "ok",
+          "status": "empty",
           "candidateCount": 10,
-          "selectedCount": 1,
-          "skippedSeen": 9,
-          "sampleTitles": [
-            "Until breathing feels good"
-          ],
+          "selectedCount": 0,
+          "skippedSeen": 10,
+          "sampleTitles": [],
           "warnings": []
         }
       ]
@@ -458,9 +450,9 @@
   },
   "summary": {
     "official": 1,
-    "departments": 9,
-    "jobs": 0,
-    "tech": 1,
+    "departments": 5,
+    "jobs": 1,
+    "tech": 0,
     "papers": 0
   }
 }

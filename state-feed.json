@@ -1,12 +1,5 @@
 {
   "seenItems": {
-    "tech:MIT Technology Review:https://www.technologyreview.com/?p=1154095": 1797680840687,
-    "papers:QbitAI:https://www.qbitai.com/?p=517984": 1797680841978,
-    "papers:QbitAI:https://www.qbitai.com/?p=517972": 1797680841978,
-    "papers:QbitAI:https://www.qbitai.com/?p=517873": 1797680841978,
-    "papers:QbitAI:https://www.qbitai.com/?p=517876": 1797680841978,
-    "papers:QbitAI:https://www.qbitai.com/?p=517864": 1797680841978,
-    "papers:QbitAI:https://www.qbitai.com/?p=517852": 1797680841978,
     "official:USTC News:https://news.ustc.edu.cn/info/1047/97322.htm": 1797767558863,
     "official:USTC News:https://news.ustc.edu.cn/info/1048/97321.htm": 1797767558863,
     "departments:工程科学学院:https://ses.ustc.edu.cn/2026/1130/c1688a761195/page.htm": 1797767584792,
@@ -231,6 +224,13 @@
     "departments:生命科学学院:https://biox.ustc.edu.cn/2026/1216/c24357a762804/page.htm": 1798814826858,
     "departments:生命科学学院:https://biox.ustc.edu.cn/2026/1216/c24245a762802/page.htm": 1798814826858,
     "departments:基础医学院:https://jcyx.ustc.edu.cn/2026/1216/c27507a762800/page.htm": 1798814830535,
-    "tech:MIT Technology Review:https://www.technologyreview.com/?p=1152392": 1798814873482
+    "tech:MIT Technology Review:https://www.technologyreview.com/?p=1152392": 1798814873482,
+    "official:USTC Academic Affairs:https://www.teach.ustc.edu.cn/notice/notice-teaching/20767.html": 1798896078867,
+    "departments:数学科学学院:https://math.ustc.edu.cn/2026/1218/c18822a763002/page.htm": 1798896087452,
+    "departments:数学科学学院:https://math.ustc.edu.cn/2026/1218/c18822a762996/page.htm": 1798896087452,
+    "departments:物理学院:https://physics.ustc.edu.cn/2026/1214/c3584a762527/page.htm": 1798896092380,
+    "departments:物理学院:http://physics.ustc.edu.cn/2010/1014/c3617a31842/page.htm": 1798896092380,
+    "departments:物理学院:http://physics.ustc.edu.cn/2017/1031/c3592a206792/page.htm": 1798896092380,
+    "jobs:USTC Job Center:https://www.job.ustc.edu.cn/SelectedTrainee/info.aspx?itemid=11416": 1798896184867
   }
 }
